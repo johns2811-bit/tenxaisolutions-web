@@ -259,7 +259,7 @@
   }
 
   function showToast(message) {
-    const toast = document.getElementById('sxs-toast');
+    const toast = document.getElementById('tx-toast');
     if (!toast) return;
     toast.textContent = message;
     toast.classList.add('is-shown');
@@ -282,7 +282,7 @@
     const area = document.createElement('textarea');
     area.value = value;
     area.setAttribute('readonly', '');
-    area.className = 'sxs-hp';
+    area.className = 'tx-hp';
     document.body.appendChild(area);
     area.select();
     try {
@@ -307,7 +307,7 @@
     lastFocusedEl = document.activeElement;
     modal.classList.add('is-open');
     document.body.classList.add('is-modal-open');
-    const closeBtn = modal.querySelector('.sxs-modal-close');
+    const closeBtn = modal.querySelector('.tx-modal-close');
     if (closeBtn) closeBtn.focus();
   }
 
@@ -315,7 +315,7 @@
     const modal = document.getElementById(modalId);
     if (!modal || !modal.classList.contains('is-open')) return;
     modal.classList.remove('is-open');
-    if (!document.querySelector('.sxs-modal.is-open')) {
+    if (!document.querySelector('.tx-modal.is-open')) {
       document.body.classList.remove('is-modal-open');
     }
     if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
@@ -332,12 +332,12 @@
     return link;
   }
 
-  // Build mobile drawer links dynamically from single #sxs-nav source
+  // Build mobile drawer links dynamically from single #tx-nav source
   function initMobileDrawer() {
-    const nav = document.getElementById('sxs-nav');
-    const toggle = document.getElementById('sxs-menu-toggle');
-    const drawer = document.getElementById('sxs-drawer');
-    const container = document.getElementById('sxs-drawer-links');
+    const nav = document.getElementById('tx-nav');
+    const toggle = document.getElementById('tx-menu-toggle');
+    const drawer = document.getElementById('tx-drawer');
+    const container = document.getElementById('tx-drawer-links');
     if (!nav || !toggle || !drawer || !container) return;
 
     const closeDrawer = () => {
@@ -346,14 +346,14 @@
     };
 
     nav.querySelectorAll('a').forEach((src) => {
-      const cloned = makeEl('a', 'sxs-drawer-link', src.textContent);
+      const cloned = makeEl('a', 'tx-drawer-link', src.textContent);
       cloned.href = src.getAttribute('href') || '#top';
       cloned.addEventListener('click', closeDrawer);
       container.appendChild(cloned);
     });
 
-    const ctaWrap = makeEl('div', 'sxs-drawer-cta');
-    const ctaBtn = buildBookingAnchor('sxs-btn sxs-btn-primary sxs-btn-full', 'Book Discovery Call');
+    const ctaWrap = makeEl('div', 'tx-drawer-cta');
+    const ctaBtn = buildBookingAnchor('tx-btn tx-btn-primary tx-btn-full', 'Book Discovery Call');
     ctaBtn.addEventListener('click', closeDrawer);
     ctaWrap.appendChild(ctaBtn);
     container.appendChild(ctaWrap);
@@ -377,7 +377,7 @@
 
   // Capabilities rendering
   function renderCapabilities() {
-    const grid = document.getElementById('sxs-cap-grid');
+    const grid = document.getElementById('tx-cap-grid');
     if (!grid) return;
     grid.replaceChildren();
 
@@ -386,19 +386,19 @@
       : CAPABILITIES.filter((item) => item.category === activeFilter);
 
     items.forEach((item) => {
-      const card = makeEl('button', 'sxs-cap-card');
+      const card = makeEl('button', 'tx-cap-card');
       card.type = 'button';
 
-      const top = makeEl('div', 'sxs-cap-top');
-      top.appendChild(makeEl('span', 'sxs-cap-tag', item.tag));
-      top.appendChild(makeEl('span', 'sxs-cap-metric', item.metric));
+      const top = makeEl('div', 'tx-cap-top');
+      top.appendChild(makeEl('span', 'tx-cap-tag', item.tag));
+      top.appendChild(makeEl('span', 'tx-cap-metric', item.metric));
 
-      const title = makeEl('h3', 'sxs-cap-title', item.title);
-      const short = makeEl('p', 'sxs-cap-short', item.short);
+      const title = makeEl('h3', 'tx-cap-title', item.title);
+      const short = makeEl('p', 'tx-cap-short', item.short);
 
-      const foot = makeEl('div', 'sxs-cap-foot');
+      const foot = makeEl('div', 'tx-cap-foot');
       foot.appendChild(makeEl('span', '', 'View workflow specs'));
-      foot.appendChild(makeEl('span', 'sxs-meta', '→'));
+      foot.appendChild(makeEl('span', 'tx-meta', '→'));
 
       card.append(top, title, short, foot);
       card.addEventListener('click', () => openCapModal(item));
@@ -407,39 +407,39 @@
   }
 
   function openCapModal(item) {
-    document.getElementById('sxs-cap-modal-tag').textContent = item.tag + ' · ' + item.metric;
-    document.getElementById('sxs-cap-modal-title').textContent = item.title;
-    document.getElementById('sxs-cap-modal-desc').textContent = item.desc;
+    document.getElementById('tx-cap-modal-tag').textContent = item.tag + ' · ' + item.metric;
+    document.getElementById('tx-cap-modal-title').textContent = item.title;
+    document.getElementById('tx-cap-modal-desc').textContent = item.desc;
 
-    const list = document.getElementById('sxs-cap-modal-points');
+    const list = document.getElementById('tx-cap-modal-points');
     list.replaceChildren();
     item.points.forEach((point) => {
-      const li = makeEl('li', 'sxs-role-bullet');
-      li.appendChild(makeEl('span', 'sxs-check-mark', '✓'));
+      const li = makeEl('li', 'tx-role-bullet');
+      li.appendChild(makeEl('span', 'tx-check-mark', '✓'));
       li.appendChild(makeEl('span', '', point));
       list.appendChild(li);
     });
 
-    openModal('sxs-cap-modal');
+    openModal('tx-cap-modal');
   }
 
   // Process rendering
   function renderProcess() {
-    const listEl = document.getElementById('sxs-process-list');
+    const listEl = document.getElementById('tx-process-list');
     if (!listEl) return;
     listEl.replaceChildren();
 
     PROCESS_STAGES.forEach((stage, idx) => {
-      const btn = makeEl('button', idx === activeStage ? 'sxs-process-btn is-active' : 'sxs-process-btn');
+      const btn = makeEl('button', idx === activeStage ? 'tx-process-btn is-active' : 'tx-process-btn');
       btn.type = 'button';
       btn.setAttribute('role', 'tab');
       btn.setAttribute('aria-selected', String(idx === activeStage));
 
-      const meta = makeEl('span', 'sxs-process-meta');
+      const meta = makeEl('span', 'tx-process-meta');
       meta.appendChild(makeEl('span', '', stage.phase));
       meta.appendChild(makeEl('span', '', stage.timeline));
 
-      btn.append(meta, makeEl('span', 'sxs-process-btn-title', stage.title));
+      btn.append(meta, makeEl('span', 'tx-process-btn-title', stage.title));
       btn.addEventListener('click', () => {
         activeStage = idx;
         renderProcess();
@@ -448,26 +448,26 @@
     });
 
     const current = PROCESS_STAGES[activeStage];
-    document.getElementById('sxs-process-phase').textContent = current.phase;
-    document.getElementById('sxs-process-title').textContent = current.title;
-    document.getElementById('sxs-process-badge').textContent = current.timeline;
-    document.getElementById('sxs-process-desc').textContent = current.desc;
-    document.getElementById('sxs-step-caption-right').textContent = current.progressText;
+    document.getElementById('tx-process-phase').textContent = current.phase;
+    document.getElementById('tx-process-title').textContent = current.title;
+    document.getElementById('tx-process-badge').textContent = current.timeline;
+    document.getElementById('tx-process-desc').textContent = current.desc;
+    document.getElementById('tx-step-caption-right').textContent = current.progressText;
 
-    const bar = document.getElementById('sxs-step-bar');
+    const bar = document.getElementById('tx-step-bar');
     bar.replaceChildren();
     PROCESS_STAGES.forEach((_stage, idx) => {
-      let cls = 'sxs-step-seg';
+      let cls = 'tx-step-seg';
       if (idx < activeStage) cls += ' is-filled';
       else if (idx === activeStage) cls += ' is-current';
       bar.appendChild(makeEl('span', cls));
     });
 
-    const delivEl = document.getElementById('sxs-process-deliverables');
+    const delivEl = document.getElementById('tx-process-deliverables');
     delivEl.replaceChildren();
     current.deliverables.forEach((text) => {
-      const li = makeEl('li', 'sxs-deliverable-item');
-      li.appendChild(makeEl('span', 'sxs-check-mark', '✓'));
+      const li = makeEl('li', 'tx-deliverable-item');
+      li.appendChild(makeEl('span', 'tx-check-mark', '✓'));
       li.appendChild(makeEl('span', '', text));
       delivEl.appendChild(li);
     });
@@ -475,13 +475,13 @@
 
   // Roles rendering
   function renderRoles() {
-    const tabsEl = document.getElementById('sxs-role-tabs');
-    const panelEl = document.getElementById('sxs-role-panel');
+    const tabsEl = document.getElementById('tx-role-tabs');
+    const panelEl = document.getElementById('tx-role-panel');
     if (!tabsEl || !panelEl) return;
 
     tabsEl.replaceChildren();
     ROLES.forEach((role) => {
-      const btn = makeEl('button', role.id === activeRole ? 'sxs-role-tab is-active' : 'sxs-role-tab', role.label);
+      const btn = makeEl('button', role.id === activeRole ? 'tx-role-tab is-active' : 'tx-role-tab', role.label);
       btn.type = 'button';
       btn.setAttribute('role', 'tab');
       btn.setAttribute('aria-selected', String(role.id === activeRole));
@@ -496,23 +496,23 @@
     panelEl.replaceChildren();
 
     const mainCol = makeEl('div');
-    mainCol.appendChild(makeEl('h3', 'sxs-role-headline', role.headline));
-    mainCol.appendChild(makeEl('p', 'sxs-role-summary', role.summary));
+    mainCol.appendChild(makeEl('h3', 'tx-role-headline', role.headline));
+    mainCol.appendChild(makeEl('p', 'tx-role-summary', role.summary));
 
-    const ul = makeEl('ul', 'sxs-role-bullets');
+    const ul = makeEl('ul', 'tx-role-bullets');
     role.bullets.forEach((bullet) => {
-      const li = makeEl('li', 'sxs-role-bullet');
-      li.appendChild(makeEl('span', 'sxs-check-mark', '✓'));
+      const li = makeEl('li', 'tx-role-bullet');
+      li.appendChild(makeEl('span', 'tx-check-mark', '✓'));
       li.appendChild(makeEl('span', '', bullet));
       ul.appendChild(li);
     });
     mainCol.appendChild(ul);
 
-    const sideCol = makeEl('div', 'sxs-role-side');
-    sideCol.appendChild(makeEl('div', 'sxs-role-side-label', role.metricLabel));
-    sideCol.appendChild(makeEl('div', 'sxs-role-side-val', role.metricVal));
-    sideCol.appendChild(makeEl('p', 'sxs-role-side-sub', role.metricSub));
-    sideCol.appendChild(buildBookingAnchor('sxs-btn sxs-btn-primary', 'Book Discovery Call'));
+    const sideCol = makeEl('div', 'tx-role-side');
+    sideCol.appendChild(makeEl('div', 'tx-role-side-label', role.metricLabel));
+    sideCol.appendChild(makeEl('div', 'tx-role-side-val', role.metricVal));
+    sideCol.appendChild(makeEl('p', 'tx-role-side-sub', role.metricSub));
+    sideCol.appendChild(buildBookingAnchor('tx-btn tx-btn-primary', 'Book Discovery Call'));
 
     panelEl.append(mainCol, sideCol);
   }
@@ -521,34 +521,34 @@
   function openLegal(docKey) {
     const doc = LEGAL_DOCS[docKey];
     if (!doc) return;
-    document.getElementById('sxs-legal-modal-title').textContent = doc.title;
-    const body = document.getElementById('sxs-legal-modal-body');
+    document.getElementById('tx-legal-modal-title').textContent = doc.title;
+    const body = document.getElementById('tx-legal-modal-body');
     body.replaceChildren();
     doc.paragraphs.forEach((text) => {
       body.appendChild(makeEl('p', '', text));
     });
-    openModal('sxs-legal-modal');
+    openModal('tx-legal-modal');
   }
 
   // Direct AJAX form submission (FormSubmit)
   function initContactForm() {
-    const form = document.getElementById('sxs-contact-form');
-    const formWrap = document.getElementById('sxs-form-wrap');
-    const successWrap = document.getElementById('sxs-form-success');
-    const errorBox = document.getElementById('sxs-form-error');
-    const submitBtn = document.getElementById('sxs-submit-btn');
-    const resetBtn = document.getElementById('sxs-reset-form');
+    const form = document.getElementById('tx-contact-form');
+    const formWrap = document.getElementById('tx-form-wrap');
+    const successWrap = document.getElementById('tx-form-success');
+    const errorBox = document.getElementById('tx-form-error');
+    const submitBtn = document.getElementById('tx-submit-btn');
+    const resetBtn = document.getElementById('tx-reset-form');
     if (!form || !formWrap || !successWrap || !errorBox || !submitBtn) return;
 
     const showError = (msg, copyPayload) => {
       errorBox.replaceChildren();
       errorBox.appendChild(makeEl('div', '', msg));
       if (copyPayload) {
-        const actions = makeEl('div', 'sxs-form-alert-actions');
-        const copyBtn = makeEl('button', 'sxs-btn sxs-btn-outline-dark sxs-btn-sm', 'Copy Message');
+        const actions = makeEl('div', 'tx-form-alert-actions');
+        const copyBtn = makeEl('button', 'tx-btn tx-btn-outline-dark tx-btn-sm', 'Copy Message');
         copyBtn.type = 'button';
         copyBtn.addEventListener('click', () => copyText(copyPayload, 'Message copied to clipboard'));
-        const bookBtn = buildBookingAnchor('sxs-btn sxs-btn-light sxs-btn-sm', 'Book Discovery Call');
+        const bookBtn = buildBookingAnchor('tx-btn tx-btn-light tx-btn-sm', 'Book Discovery Call');
         actions.append(copyBtn, bookBtn);
         errorBox.appendChild(actions);
       }
@@ -561,9 +561,9 @@
     };
 
     const renderSuccess = (name, focus, email) => {
-      document.getElementById('sxs-success-name').textContent = name;
-      document.getElementById('sxs-success-focus').textContent = focus;
-      document.getElementById('sxs-success-email').textContent = email;
+      document.getElementById('tx-success-name').textContent = name;
+      document.getElementById('tx-success-focus').textContent = focus;
+      document.getElementById('tx-success-email').textContent = email;
       formWrap.classList.add('is-hidden');
       successWrap.classList.remove('is-hidden');
     };
@@ -673,14 +673,14 @@
 
   // Header scroll border, reveal observer & active nav spy
   function initObservers() {
-    const header = document.getElementById('sxs-header');
+    const header = document.getElementById('tx-header');
     if (header) {
       const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 12);
       window.addEventListener('scroll', onScroll, { passive: true });
       onScroll();
     }
 
-    const revealEls = document.querySelectorAll('.sxs-reveal');
+    const revealEls = document.querySelectorAll('.tx-reveal');
     if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const io = new IntersectionObserver(
         (entries) => {
@@ -698,7 +698,7 @@
       revealEls.forEach((el) => el.classList.add('is-visible'));
     }
 
-    const navLinks = Array.from(document.querySelectorAll('#sxs-nav .sxs-nav-link'));
+    const navLinks = Array.from(document.querySelectorAll('#tx-nav .tx-nav-link'));
     const sections = ['blueprints', 'capabilities', 'process', 'teams', 'contact']
       .map((id) => document.getElementById(id))
       .filter(Boolean);
@@ -741,10 +741,10 @@
     initContactForm();
     initObservers();
 
-    document.querySelectorAll('[data-sxs-filter]').forEach((btn) => {
+    document.querySelectorAll('[data-tx-filter]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        activeFilter = btn.getAttribute('data-sxs-filter') || 'all';
-        document.querySelectorAll('[data-sxs-filter]').forEach((other) => {
+        activeFilter = btn.getAttribute('data-tx-filter') || 'all';
+        document.querySelectorAll('[data-tx-filter]').forEach((other) => {
           const isMatch = other === btn;
           other.classList.toggle('is-active', isMatch);
           other.setAttribute('aria-selected', String(isMatch));
@@ -753,15 +753,15 @@
       });
     });
 
-    document.querySelectorAll('[data-sxs-legal]').forEach((btn) => {
-      btn.addEventListener('click', () => openLegal(btn.getAttribute('data-sxs-legal')));
+    document.querySelectorAll('[data-tx-legal]').forEach((btn) => {
+      btn.addEventListener('click', () => openLegal(btn.getAttribute('data-tx-legal')));
     });
 
-    document.querySelectorAll('[data-sxs-close]').forEach((btn) => {
-      btn.addEventListener('click', () => closeModal(btn.getAttribute('data-sxs-close')));
+    document.querySelectorAll('[data-tx-close]').forEach((btn) => {
+      btn.addEventListener('click', () => closeModal(btn.getAttribute('data-tx-close')));
     });
 
-    document.querySelectorAll('.sxs-modal').forEach((modal) => {
+    document.querySelectorAll('.tx-modal').forEach((modal) => {
       modal.addEventListener('click', (evt) => {
         if (evt.target === modal) closeModal(modal.id);
       });
@@ -769,11 +769,11 @@
 
     document.addEventListener('keydown', (evt) => {
       if (evt.key === 'Escape') {
-        document.querySelectorAll('.sxs-modal.is-open').forEach((m) => closeModal(m.id));
+        document.querySelectorAll('.tx-modal.is-open').forEach((m) => closeModal(m.id));
       }
     });
 
-    const copyEmailBtn = document.getElementById('sxs-copy-email');
+    const copyEmailBtn = document.getElementById('tx-copy-email');
     if (copyEmailBtn) {
       copyEmailBtn.addEventListener('click', () => {
         copyText(CFG.contactEmail, 'Copied ' + CFG.contactEmail);
