@@ -1,964 +1,467 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Schone AI Solutions — Autonomous AI Engineering & Enterprise Elevation</title>
-  <meta name="description" content="Schone AI Solutions delivers custom-tailored autonomous AI agents, agentic software workflows, browser automation, and enterprise AI orchestration. Always climbing." />
-  <meta name="theme-color" content="#050A14" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests;" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Schone AI Solutions — Autonomous AI Agents for Operations &amp; Engineering</title>
+  <meta name="description" content="Schone AI Solutions (tenxaisolutions.com) builds verified autonomous AI workflows that automate manual back-office work, customer onboarding, and QA without adding headcount." />
+  <meta name="theme-color" content="#F6F4EF" />
   <link rel="canonical" href="https://tenxaisolutions.com/" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338BDF8'/%3E%3Cstop offset='55%25' stop-color='%232563EB'/%3E%3Cstop offset='100%25' stop-color='%230F766E'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M5 23L12.5 10.5L16.5 17L20.5 12L27 23H5Z' fill='white' fill-opacity='0.95'/%3E%3Cpath d='M12.5 10.5L15 14.6L13.1 15.4L11.2 14L12.5 10.5Z' fill='%230EA5E9' fill-opacity='0.5'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231B4332'/%3E%3Cpath d='M6 23L13.5 10L17.5 16.5L21 12L26 23H6Z' fill='%23F6F4EF'/%3E%3C/svg%3E" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tenxaisolutions.com/" />
   <meta property="og:site_name" content="Schone AI Solutions" />
-  <meta property="og:title" content="Schone AI Solutions — Autonomous AI Engineering &amp; Enterprise Elevation" />
-  <meta property="og:description" content="Custom-tailored autonomous AI agents, agentic software workflows, browser automation, and enterprise AI orchestration. Always climbing." />
+  <meta property="og:title" content="Schone AI Solutions — Autonomous AI Agents for Operations &amp; Engineering" />
+  <meta property="og:description" content="Delivering 10X Operational &amp; Engineering Velocity. Automate manual back-office work, customer onboarding, and QA with zero data leakage." />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Schone AI Solutions — Autonomous AI Engineering &amp; Enterprise Elevation" />
-  <meta name="twitter:description" content="Custom-tailored autonomous AI agents, agentic software workflows, browser automation, and enterprise AI orchestration. Always climbing." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
-            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
-          },
-          colors: {
-            summit: {
-              950: '#050A14',
-              900: '#0B1220',
-              800: '#131D31',
-              700: '#1E293B',
-              600: '#334155',
-            },
-            glacier: {
-              50: '#F0F9FF',
-              100: '#E0F2FE',
-              200: '#BAE6FD',
-              300: '#7DD3FC',
-              400: '#38BDF8',
-              500: '#0EA5E9',
-              600: '#0284C7',
-            },
-            alpine: {
-              blue: '#2563EB',
-              indigo: '#4F46E5',
-              pine: '#0F766E',
-              emerald: '#10B981',
-              snow: '#F8FAFC',
-            },
-          },
-          boxShadow: {
-            glass: '0 8px 32px rgba(15, 23, 42, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.7)',
-            'glass-dark': '0 16px 48px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08)',
-            elevation: '0 24px 60px -15px rgba(15, 23, 42, 0.14)',
-          },
-        },
-      },
-    };
-  </script>
-  <style>
-    :root {
-      color-scheme: light;
-    }
-
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: #F8FAFC;
-      color: #0F172A;
-      overflow-x: hidden;
-    }
-
-    /* Subtle topographic pattern overlays */
-    .topo-dark {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%237dd3fc' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M-50 120 Q 100 40 250 130 T 650 100'/%3E%3Cpath d='M-50 160 Q 110 75 260 165 T 650 140'/%3E%3Cpath d='M-50 200 Q 120 115 275 200 T 650 180'/%3E%3Cpath d='M-50 250 Q 140 160 300 240 T 650 225'/%3E%3Cpath d='M-50 310 Q 160 220 330 295 T 650 290'/%3E%3Cpath d='M-50 380 Q 180 280 355 350 T 650 360'/%3E%3Cpath d='M-50 450 Q 190 360 380 420 T 650 440'/%3E%3Cpath d='M120 40 C 210 -20, 320 20, 380 90 C 440 160, 490 120, 560 180'/%3E%3Cpath d='M150 65 C 225 15, 310 50, 360 110 C 410 170, 465 145, 530 195'/%3E%3Cpath d='M-20 490 C 90 420, 190 480, 290 430 C 390 380, 510 470, 620 410'/%3E%3C/g%3E%3C/svg%3E");
-      background-size: 640px 640px;
-    }
-
-    .topo-light {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640' viewBox='0 0 640 640'%3E%3Cg fill='none' stroke='%230f172a' stroke-opacity='0.04' stroke-width='1'%3E%3Cpath d='M-40 140 Q 130 50 310 150 T 680 110'/%3E%3Cpath d='M-40 185 Q 140 95 320 190 T 680 155'/%3E%3Cpath d='M-40 230 Q 150 145 335 235 T 680 205'/%3E%3Cpath d='M-40 285 Q 170 195 350 285 T 680 265'/%3E%3Cpath d='M-40 350 Q 190 255 375 340 T 680 330'/%3E%3Cpath d='M-40 420 Q 210 330 400 400 T 680 405'/%3E%3Cpath d='M-40 495 Q 230 410 430 475 T 680 485'/%3E%3Cellipse cx='480' cy='180' rx='110' ry='55' transform='rotate(-14 480 180)'/%3E%3Cellipse cx='480' cy='180' rx='72' ry='34' transform='rotate(-14 480 180)'/%3E%3Cellipse cx='480' cy='180' rx='36' ry='16' transform='rotate(-14 480 180)'/%3E%3C/g%3E%3C/svg%3E");
-      background-size: 640px 640px;
-    }
-
-    /* Frosted glass surfaces */
-    .glass-light {
-      background: rgba(255, 255, 255, 0.78);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(15, 23, 42, 0.08);
-    }
-
-    .glass-dark {
-      background: rgba(15, 23, 42, 0.56);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .glass-nav {
-      background: rgba(248, 250, 252, 0.76);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(15, 23, 42, 0.06);
-    }
-
-    .glass-nav-dark {
-      background: rgba(5, 10, 20, 0.65);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    /* Refined scroll reveal motion */
-    .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Subtle floating altitude glow */
-    @keyframes alpineDrift {
-      0%, 100% { transform: translateY(0px) translateX(0px); }
-      50% { transform: translateY(-10px) translateX(6px); }
-    }
-
-    .drift-slow {
-      animation: alpineDrift 12s ease-in-out infinite;
-    }
-
-    /* Active tab underline & elevation indicator */
-    .cap-tab {
-      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .cap-tab.active {
-      background: #0F172A;
-      color: #FFFFFF;
-      box-shadow: 0 10px 24px -8px rgba(15, 23, 42, 0.35);
-    }
-
-    .stage-btn.active {
-      background: rgba(56, 189, 248, 0.14);
-      border-color: rgba(56, 189, 248, 0.6);
-    }
-
-    .stage-btn.active .stage-dot {
-      background: #38BDF8;
-      box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.22);
-    }
-
-    .nav-link.active {
-      color: #0284C7;
-    }
-
-    /* Custom subtle scrollbar */
-    ::-webkit-scrollbar {
-      width: 9px;
-      height: 9px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #0B1220;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #334155;
-      border-radius: 999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #475569;
-    }
-
-    /* Gradient text */
-    .text-gradient-alpine {
-      background: linear-gradient(120deg, #FFFFFF 0%, #BAE6FD 52%, #38BDF8 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .text-gradient-summit {
-      background: linear-gradient(120deg, #0F172A 0%, #1D4ED8 55%, #0F766E 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-  </style>
+  <meta name="twitter:title" content="Schone AI Solutions — Autonomous AI Agents for Operations &amp; Engineering" />
+  <meta name="twitter:description" content="Delivering 10X Operational &amp; Engineering Velocity. Verified workflows deployed in weeks, not quarters." />
+  <link rel="stylesheet" href="assets/css/sxs-core.css" />
+  <script src="assets/js/sxs-app.js" defer></script>
 </head>
-<body class="antialiased selection:bg-glacier-200 selection:text-summit-900">
+<body id="top">
+  <a href="#main-content" class="sxs-skip-link">Skip to main content</a>
 
-  <!-- Global Toast Notification -->
-  <div id="toast" class="fixed bottom-6 right-6 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
-    <div class="flex items-center gap-3 rounded-2xl bg-summit-900/95 px-4 py-3 text-sm font-medium text-white shadow-2xl border border-white/15 backdrop-blur-xl">
-      <span class="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300">
-        <i data-lucide="check" class="h-3.5 w-3.5"></i>
-      </span>
-      <span id="toast-message">Copied to clipboard</span>
-    </div>
-  </div>
+  <div id="sxs-toast" class="sxs-toast" role="status" aria-live="polite"></div>
 
-  <!-- Navigation Header -->
-  <header id="navbar" class="fixed inset-x-0 top-0 z-40 glass-nav-dark transition-all duration-300">
-    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-      <!-- Brand Mark -->
-      <a href="#home" class="group flex items-center gap-2.5 focus:outline-none">
-        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-glacier-400 via-alpine-blue to-alpine-pine shadow-md ring-1 ring-white/20 transition-transform duration-300 group-hover:scale-105">
-          <svg viewBox="0 0 28 28" class="h-5 w-5" fill="none" aria-hidden="true">
-            <path d="M3 21L10.5 8.5L14.5 15L18.5 10L25 21H3Z" fill="white" fill-opacity="0.95"/>
-            <path d="M10.5 8.5L13 12.6L11.1 13.4L9.2 12L10.5 8.5Z" fill="#0EA5E9" fill-opacity="0.5"/>
+  <!-- Single Header Navigation -->
+  <header id="sxs-header" class="sxs-header">
+    <div class="sxs-container sxs-header-inner">
+      <a href="#top" class="sxs-brand">
+        <span class="sxs-brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+            <path d="M3 18L9.5 7L13 12.5L16.2 8.5L21 18H3Z" fill="currentColor" />
           </svg>
         </span>
-        <div class="flex flex-col leading-none">
-          <span id="nav-brand-title" class="text-[15px] font-semibold tracking-tight text-white transition-colors">Schone AI</span>
-          <span id="nav-brand-sub" class="font-mono text-[10px] font-medium uppercase tracking-[0.18em] text-glacier-300/90 transition-colors">Solutions</span>
-        </div>
+        <span class="sxs-brand-text">
+          <span class="sxs-brand-name">Schone AI Solutions</span>
+          <span class="sxs-brand-domain">tenxaisolutions.com</span>
+        </span>
       </a>
 
-      <!-- Desktop Nav Links -->
-      <nav class="hidden items-center gap-7 md:flex" aria-label="Primary">
-        <a href="#pillars" class="nav-link text-[13px] font-medium text-slate-200 transition-colors hover:text-glacier-300">Approach</a>
-        <a href="#capabilities" class="nav-link text-[13px] font-medium text-slate-200 transition-colors hover:text-glacier-300">Capabilities</a>
-        <a href="#elevation" class="nav-link text-[13px] font-medium text-slate-200 transition-colors hover:text-glacier-300">Elevation</a>
-        <a href="#architecture" class="nav-link text-[13px] font-medium text-slate-200 transition-colors hover:text-glacier-300">Architecture</a>
-        <a href="#why-us" class="nav-link text-[13px] font-medium text-slate-200 transition-colors hover:text-glacier-300">Why Schone</a>
-        <a href="#contact" class="nav-link text-[13px] font-medium text-slate-200 transition-colors hover:text-glacier-300">Contact</a>
+      <nav id="sxs-nav" class="sxs-nav" aria-label="Primary">
+        <a href="#blueprints" class="sxs-nav-link">Blueprints</a>
+        <a href="#capabilities" class="sxs-nav-link">Capabilities</a>
+        <a href="#process" class="sxs-nav-link">Process</a>
+        <a href="#teams" class="sxs-nav-link">Teams</a>
+        <a href="#contact" class="sxs-nav-link">Contact</a>
       </nav>
 
-      <!-- Desktop CTA -->
-      <div class="hidden items-center gap-3 md:flex">
-        <a href="mailto:tenx@tenxaisolutions.com" class="font-mono text-[11px] font-medium tracking-wide text-slate-300 transition-colors hover:text-white" id="nav-email">
-          TENX@TENXAISOLUTIONS.COM
+      <div class="sxs-header-actions">
+        <a href="https://calendar.app.google/3bAboSWSBrDPncEB7" target="_blank" rel="noopener noreferrer" class="sxs-btn sxs-btn-primary sxs-btn-sm">
+          Book Discovery Call
         </a>
-        <a href="#contact" class="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-[13px] font-semibold text-summit-900 shadow-sm transition-all hover:bg-glacier-100 hover:shadow-md">
-          <span>Start Climbing</span>
-          <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
-        </a>
-      </div>
-
-      <!-- Mobile Menu Button -->
-      <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 text-white transition hover:bg-white/10 md:hidden">
-        <i data-lucide="menu" id="mobile-menu-icon" class="h-5 w-5"></i>
-      </button>
-    </div>
-
-    <!-- Mobile Nav Drawer -->
-    <div id="mobile-menu" class="hidden border-t border-white/10 bg-summit-950/95 px-4 pb-5 pt-3 backdrop-blur-2xl md:hidden">
-      <div class="flex flex-col space-y-1">
-        <a href="#pillars" class="mobile-nav-link rounded-xl px-3 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white">Approach</a>
-        <a href="#capabilities" class="mobile-nav-link rounded-xl px-3 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white">Capabilities</a>
-        <a href="#elevation" class="mobile-nav-link rounded-xl px-3 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white">Elevation Journey</a>
-        <a href="#architecture" class="mobile-nav-link rounded-xl px-3 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white">Architecture</a>
-        <a href="#why-us" class="mobile-nav-link rounded-xl px-3 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white">Why Schone AI</a>
-        <a href="#contact" class="mobile-nav-link rounded-xl px-3 py-2.5 text-sm font-medium text-slate-200 hover:bg-white/10 hover:text-white">Contact</a>
-      </div>
-      <div class="mt-4 flex flex-col gap-2.5 border-t border-white/10 pt-4">
-        <a href="mailto:tenx@tenxaisolutions.com" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 font-mono text-xs text-glacier-200">
-          <i data-lucide="mail" class="h-3.5 w-3.5"></i>
-          TENX@TENXAISOLUTIONS.COM
-        </a>
-        <a href="#contact" class="mobile-nav-link inline-flex items-center justify-center gap-2 rounded-xl bg-glacier-400 px-4 py-2.5 text-sm font-semibold text-summit-950">
-          Request Consultation
-          <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-        </a>
+        <button id="sxs-menu-toggle" type="button" class="sxs-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sxs-drawer">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <main>
-    <!-- HERO SECTION -->
-    <section id="home" class="relative overflow-hidden bg-summit-950 pt-28 pb-36 sm:pt-36 sm:pb-48 lg:pt-40 lg:pb-56 topo-dark">
-      <!-- Atmospheric radial glow -->
-      <div class="pointer-events-none absolute -top-32 left-1/2 h-[540px] w-[960px] -translate-x-1/2 rounded-full bg-gradient-to-b from-glacier-500/20 via-alpine-blue/12 to-transparent blur-3xl"></div>
-      <div class="pointer-events-none absolute top-40 -right-24 h-80 w-80 rounded-full bg-alpine-pine/20 blur-3xl drift-slow"></div>
-      <div class="pointer-events-none absolute top-64 -left-24 h-80 w-80 rounded-full bg-sky-500/15 blur-3xl drift-slow" style="animation-delay: -5s;"></div>
+  <!-- Mobile Drawer (populated dynamically from #sxs-nav to prevent duplicate nav markup) -->
+  <div id="sxs-drawer" class="sxs-drawer" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="sxs-drawer-panel">
+      <div id="sxs-drawer-links" class="sxs-drawer-links"></div>
+    </div>
+  </div>
 
-      <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <!-- Altitude badge -->
-        <div class="mb-7 flex flex-wrap items-center justify-center gap-3 sm:justify-start">
-          <div class="inline-flex items-center gap-2.5 rounded-full border border-glacier-400/25 bg-glacier-400/10 px-3.5 py-1.5 backdrop-blur-md">
-            <span class="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.85)]"></span>
-            <span class="font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-glacier-200">Colorado Alpine Engineering · Always Climbing</span>
-          </div>
-          <span class="hidden font-mono text-[11px] text-slate-400 sm:inline-flex items-center gap-1.5">
-            <i data-lucide="mountain" class="h-3.5 w-3.5 text-glacier-400"></i>
-            ELEV. 5,280 → 14,440 FT
-          </span>
-        </div>
-
-        <!-- Split Hero Content -->
-        <div class="grid items-center gap-12 lg:grid-cols-12">
-          <div class="lg:col-span-7 text-center sm:text-left">
-            <h1 class="text-4xl font-semibold leading-[1.06] tracking-[-0.03em] text-white sm:text-6xl lg:text-[4.25rem]">
-              Enterprise AI built to reach the
-              <span class="text-gradient-alpine">summit.</span>
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="sxs-hero">
+      <div class="sxs-container">
+        <div class="sxs-hero-grid">
+          <div>
+            <div class="sxs-eyebrow">Colorado Practical AI Engineering</div>
+            <p class="sxs-bridge-line">
+              Schone AI Solutions — Delivering 10X Operational &amp; Engineering Velocity
+              <span class="sxs-bridge-sep" aria-hidden="true">|</span>
+              <span class="sxs-mono">tenxaisolutions.com</span>
+            </p>
+            <h1 class="sxs-hero-title">
+              Autonomous AI agents built to replace manual engineering and operations.
             </h1>
-            <p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg lg:text-[1.18rem]">
-              Schone AI Solutions engineers custom autonomous agent systems, agentic software workflows, browser-verified automation, and multi-model orchestration — built with the precision of modern enterprise software and the relentless spirit of the Rockies.
+            <p class="sxs-hero-sub">
+              We build verified agentic workflows that automate manual back-office work, customer onboarding, and QA — protecting revenue and speeding up delivery without adding headcount, with zero data leakage.
             </p>
-
-            <!-- Hero CTAs -->
-            <div class="mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center">
-              <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-summit-950 shadow-lg shadow-glacier-500/10 transition-all hover:-translate-y-0.5 hover:bg-glacier-100">
-                <span>Schedule Discovery</span>
-                <i data-lucide="arrow-right" class="h-4 w-4"></i>
-              </a>
-              <a href="#capabilities" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-md transition-all hover:border-glacier-300/50 hover:bg-white/10">
-                <span>Explore Capabilities</span>
-                <i data-lucide="chevron-down" class="h-4 w-4 text-glacier-300"></i>
-              </a>
-            </div>
-
-            <!-- Quick Domain / Direct Email line -->
-            <div class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-400 sm:justify-start">
-              <span class="inline-flex items-center gap-1.5 font-mono text-slate-300">
-                <i data-lucide="globe" class="h-3.5 w-3.5 text-glacier-400"></i>
-                TENXAISOLUTIONS.COM
-              </span>
-              <a href="mailto:tenx@tenxaisolutions.com" class="inline-flex items-center gap-1.5 font-mono text-glacier-300 transition hover:text-white">
-                <i data-lucide="mail" class="h-3.5 w-3.5"></i>
-                TENX@TENXAISOLUTIONS.COM
-              </a>
-            </div>
-          </div>
-
-          <!-- Frosted Live Telemetry / Mission Console Card -->
-          <div class="lg:col-span-5">
-            <div class="glass-dark relative overflow-hidden rounded-3xl p-6 shadow-glass-dark">
-              <div class="flex items-center justify-between border-b border-white/10 pb-4">
-                <div class="flex items-center gap-2">
-                  <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
-                  <span class="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-slate-200">Orchestration Console</span>
-                </div>
-                <span class="rounded-full bg-glacier-400/15 px-2.5 py-0.5 font-mono text-[10px] font-medium text-glacier-300">MULTI-AGENT</span>
-              </div>
-
-              <!-- Live interactive mode switcher inside hero card -->
-              <div class="mt-4 space-y-3" id="hero-workflow-list">
-                <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-3.5 transition hover:border-glacier-400/40">
-                  <div class="flex items-center justify-between">
-                    <span class="flex items-center gap-2 text-xs font-semibold text-white">
-                      <i data-lucide="git-branch" class="h-3.5 w-3.5 text-glacier-400"></i>
-                      Codebase Migration Agent
-                    </span>
-                    <span class="font-mono text-[10px] text-emerald-300">VERIFIED</span>
-                  </div>
-                  <p class="mt-1.5 text-[11px] leading-relaxed text-slate-400">Mapped 48 modules, generated diff artifacts, ran automated test suite.</p>
-                </div>
-
-                <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-3.5 transition hover:border-glacier-400/40">
-                  <div class="flex items-center justify-between">
-                    <span class="flex items-center gap-2 text-xs font-semibold text-white">
-                      <i data-lucide="monitor-check" class="h-3.5 w-3.5 text-sky-400"></i>
-                      Browser QA Verification
-                    </span>
-                    <span class="font-mono text-[10px] text-glacier-300">PARALLEL</span>
-                  </div>
-                  <p class="mt-1.5 text-[11px] leading-relaxed text-slate-400">Inspected viewports, verified zero console errors, captured walkthrough snapshots.</p>
-                </div>
-
-                <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-3.5 transition hover:border-glacier-400/40">
-                  <div class="flex items-center justify-between">
-                    <span class="flex items-center gap-2 text-xs font-semibold text-white">
-                      <i data-lucide="layers" class="h-3.5 w-3.5 text-emerald-400"></i>
-                      Multi-Model Router
-                    </span>
-                    <span class="font-mono text-[10px] text-slate-300">ACTIVE</span>
-                  </div>
-                  <p class="mt-1.5 text-[11px] leading-relaxed text-slate-400">Deep reasoning assigned to planning; low-latency models executing sub-tasks.</p>
-                </div>
-              </div>
-
-              <!-- Subtle Altitude Bar -->
-              <div class="mt-5 border-t border-white/10 pt-4">
-                <div class="flex items-center justify-between font-mono text-[10px] text-slate-400">
-                  <span>MISSION ELEVATION</span>
-                  <span class="text-glacier-300">14,440 FT · SUMMIT READY</span>
-                </div>
-                <div class="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
-                  <div class="h-full w-4/5 rounded-full bg-gradient-to-r from-alpine-pine via-glacier-400 to-sky-200"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bespoke Multi-Layered Colorado Mountain Silhouette Transition -->
-      <div class="pointer-events-none absolute inset-x-0 bottom-0 z-0 leading-none">
-        <svg viewBox="0 0 1440 280" preserveAspectRatio="none" class="block h-36 w-full sm:h-48 lg:h-60" aria-hidden="true">
-          <defs>
-            <linearGradient id="mtnFar" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0.55" />
-              <stop offset="100%" stop-color="#0B1220" stop-opacity="0.95" />
-            </linearGradient>
-            <linearGradient id="mtnMid" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#0F2942" stop-opacity="0.9" />
-              <stop offset="100%" stop-color="#091526" stop-opacity="1" />
-            </linearGradient>
-            <linearGradient id="snowRim" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.35" />
-              <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.08" />
-              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
-            </linearGradient>
-          </defs>
-          <!-- Distant Continental Divide Range -->
-          <path d="M0,210 L120,165 L230,190 L380,95 L510,168 L640,120 L785,172 L945,58 L1085,148 L1215,92 L1340,152 L1440,118 L1440,280 L0,280 Z" fill="url(#mtnFar)" />
-          <!-- Subtle sunlit snow ridge highlights -->
-          <path d="M380,95 L430,125 L410,136 L380,95 Z M945,58 L1002,96 L972,112 L945,58 Z M1215,92 L1264,118 L1238,128 L1215,92 Z" fill="url(#snowRim)" />
-          <!-- Mid Alpine Ridge -->
-          <path d="M0,235 L95,180 L215,212 L340,145 L465,198 L590,142 L735,208 L870,135 L1020,202 L1175,126 L1315,195 L1440,162 L1440,280 L0,280 Z" fill="url(#mtnMid)" />
-          <!-- Crisp Foreground Snow Cap Divider transitioning to light canvas -->
-          <path d="M0,248 L165,208 L310,238 L495,192 L670,244 L835,196 L1015,246 L1195,190 L1350,234 L1440,210 L1440,282 L0,282 Z" fill="#F8FAFC" />
-        </svg>
-      </div>
-    </section>
-
-    <!-- 4 CORE PILLARS (Modeled on reference site's Welcome + 4 Pillar grid) -->
-    <section id="pillars" class="relative bg-alpine-snow py-20 sm:py-28 topo-light">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="mx-auto max-w-3xl text-center reveal">
-          <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1 shadow-sm">
-            <span class="font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-alpine-pine">Base Camp · 5,280 FT</span>
-          </div>
-          <h2 class="text-3xl font-semibold tracking-[-0.025em] text-summit-900 sm:text-4xl lg:text-[2.75rem]">
-            Welcome to Schone AI Solutions
-          </h2>
-          <p class="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
-            We replace fragmented manual workflows with cohesive, autonomous engineering systems — engineered around your codebase, your security posture, and your highest-ambition goals.
-          </p>
-        </div>
-
-        <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <!-- Pillar 1 -->
-          <div class="reveal glass-light group rounded-3xl p-7 shadow-glass transition-all duration-300 hover:-translate-y-1 hover:shadow-elevation">
-            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-50 text-glacier-600 ring-1 ring-sky-100 transition-colors group-hover:bg-summit-900 group-hover:text-glacier-300">
-              <i data-lucide="cpu" class="h-6 w-6"></i>
-            </div>
-            <h3 class="text-lg font-semibold text-summit-900">Autonomous Execution</h3>
-            <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
-              Deploy task-oriented agents that plan, write, run, test, and verify complete engineering objectives across terminals, editors, and live browsers.
-            </p>
-          </div>
-
-          <!-- Pillar 2 -->
-          <div class="reveal glass-light group rounded-3xl p-7 shadow-glass transition-all duration-300 hover:-translate-y-1 hover:shadow-elevation" style="transition-delay: 80ms;">
-            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-alpine-pine ring-1 ring-emerald-100 transition-colors group-hover:bg-summit-900 group-hover:text-emerald-300">
-              <i data-lucide="shield-check" class="h-6 w-6"></i>
-            </div>
-            <h3 class="text-lg font-semibold text-summit-900">Enterprise Precision</h3>
-            <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
-              Every action is grounded in inspectable artifacts, approval checkpoints, and strict privacy boundaries — your proprietary data stays yours.
-            </p>
-          </div>
-
-          <!-- Pillar 3 -->
-          <div class="reveal glass-light group rounded-3xl p-7 shadow-glass transition-all duration-300 hover:-translate-y-1 hover:shadow-elevation" style="transition-delay: 160ms;">
-            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-50 text-alpine-indigo ring-1 ring-indigo-100 transition-colors group-hover:bg-summit-900 group-hover:text-indigo-300">
-              <i data-lucide="sliders-horizontal" class="h-6 w-6"></i>
-            </div>
-            <h3 class="text-lg font-semibold text-summit-900">Highly Tailored</h3>
-            <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
-              Custom multi-model routing, bespoke tool integrations, and persistent knowledge bases shaped directly around your team's architecture.
-            </p>
-          </div>
-
-          <!-- Pillar 4 -->
-          <div class="reveal glass-light group rounded-3xl p-7 shadow-glass transition-all duration-300 hover:-translate-y-1 hover:shadow-elevation" style="transition-delay: 240ms;">
-            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-100 text-summit-800 ring-1 ring-slate-200 transition-colors group-hover:bg-summit-900 group-hover:text-glacier-300">
-              <i data-lucide="compass" class="h-6 w-6"></i>
-            </div>
-            <h3 class="text-lg font-semibold text-summit-900">Always Climbing</h3>
-            <p class="mt-2.5 text-sm leading-relaxed text-slate-600">
-              Continuous background orchestration, recurring automations, and feedback-driven learning compound your team's velocity climb after climb.
-            </p>
-          </div>
-        </div>
-
-        <!-- Split Mission Statement (Modeled on reference site's Solutions Designed for Your Success) -->
-        <div class="mt-20 grid items-center gap-12 rounded-[2rem] border border-slate-200/80 bg-white p-8 shadow-elevation sm:p-12 lg:grid-cols-12 reveal">
-          <div class="lg:col-span-7">
-            <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-glacier-600">Mission & Positioning</span>
-            <h3 class="mt-3 text-2xl font-semibold tracking-[-0.02em] text-summit-900 sm:text-3xl">
-              Autonomous AI Solutions Designed for <span class="text-gradient-summit">Your Ascent</span>
-            </h3>
-            <p class="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
-              The previous generation of AI tools helped individuals type a little faster. The next generation orchestrates entire outcomes. Whether you are a fast-moving product team or a global enterprise modernizing mission-critical infrastructure, Schone AI Solutions designs custom agentic systems that operate smoothly across codebases, terminals, browsers, and cloud pipelines.
-            </p>
-            <div class="mt-7 flex flex-wrap gap-3">
-              <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-summit-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-summit-800">
-                Get a Custom Roadmap
-                <i data-lucide="arrow-right" class="h-4 w-4"></i>
-              </a>
-              <a href="#elevation" class="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-medium text-slate-700 transition hover:border-slate-400 hover:bg-slate-50">
-                View Elevation Process
-              </a>
-            </div>
-          </div>
-
-          <!-- Alpine Crest Geometric Graphic -->
-          <div class="lg:col-span-5">
-            <div class="relative overflow-hidden rounded-3xl bg-summit-900 p-7 text-white shadow-lg">
-              <div class="absolute inset-0 topo-dark opacity-70"></div>
-              <div class="relative z-10 grid grid-cols-2 gap-4">
-                <div class="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-md">
-                  <div class="font-mono text-2xl font-semibold text-glacier-300">24/7</div>
-                  <div class="mt-1 text-xs text-slate-300">Asynchronous agent & scheduled execution</div>
-                </div>
-                <div class="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-md">
-                  <div class="font-mono text-2xl font-semibold text-emerald-300">Multi</div>
-                  <div class="mt-1 text-xs text-slate-300">Frontier model optionality with zero lock-in</div>
-                </div>
-                <div class="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-md">
-                  <div class="font-mono text-2xl font-semibold text-sky-200">100%</div>
-                  <div class="mt-1 text-xs text-slate-300">Inspectable plan & diff artifact verification</div>
-                </div>
-                <div class="rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-md">
-                  <div class="font-mono text-2xl font-semibold text-white">14,440<span class="text-xs font-normal text-slate-400"> ft</span></div>
-                  <div class="mt-1 text-xs text-slate-300">Colorado-inspired engineering standard</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- INTERACTIVE CAPABILITIES SECTION -->
-    <section id="capabilities" class="relative bg-white py-20 sm:py-28 border-t border-slate-200/70">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between reveal">
-          <div class="max-w-2xl">
-            <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-sky-200 bg-sky-50 px-3.5 py-1">
-              <span class="font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-glacier-600">Timberline · 11,400 FT</span>
-            </div>
-            <h2 class="text-3xl font-semibold tracking-[-0.025em] text-summit-900 sm:text-4xl lg:text-[2.75rem]">
-              Custom AI Engineering Capabilities
-            </h2>
-            <p class="mt-3 text-base text-slate-600">
-              Every capability is architected and tailored by Schone AI Solutions for your exact engineering workflows, repositories, and compliance standards.
-            </p>
-          </div>
-
-          <!-- Filter Tabs -->
-          <div class="flex flex-wrap gap-2 rounded-2xl border border-slate-200 bg-slate-50 p-1.5" role="tablist" aria-label="Filter capabilities">
-            <button type="button" data-filter="all" class="cap-tab active rounded-xl px-4 py-2 text-xs font-semibold text-slate-700">All (8)</button>
-            <button type="button" data-filter="agents" class="cap-tab rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 hover:text-summit-900">Agents & Orchestration</button>
-            <button type="button" data-filter="engineering" class="cap-tab rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 hover:text-summit-900">Code & Verification</button>
-            <button type="button" data-filter="enterprise" class="cap-tab rounded-xl px-4 py-2 text-xs font-semibold text-slate-600 hover:text-summit-900">Enterprise Scale</button>
-          </div>
-        </div>
-
-        <!-- Capabilities Grid (populated by JS for crisp filtering & modal inspection) -->
-        <div id="capabilities-grid" class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
-      </div>
-    </section>
-
-    <!-- INTERACTIVE ELEVATION JOURNEY (Dark Alpine Theme) -->
-    <section id="elevation" class="relative overflow-hidden bg-summit-950 py-24 sm:py-32 text-white topo-dark">
-      <div class="pointer-events-none absolute -top-24 right-1/4 h-96 w-96 rounded-full bg-glacier-500/15 blur-3xl"></div>
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
-        <div class="max-w-3xl reveal">
-          <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-glacier-400/25 bg-glacier-400/10 px-3.5 py-1">
-            <span class="font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-glacier-200">Alpine Ridge · Elevation Profile</span>
-          </div>
-          <h2 class="text-3xl font-semibold tracking-[-0.025em] sm:text-4xl lg:text-[2.75rem]">
-            From Base Camp to Summit Scale
-          </h2>
-          <p class="mt-4 text-base text-slate-300">
-            Select any altitude marker below to explore how we guide organizations from initial workflow discovery to fully orchestrated, production-verified AI engineering.
-          </p>
-        </div>
-
-        <!-- Interactive Altitude Selector + Dynamic Panel -->
-        <div class="mt-12 grid gap-8 lg:grid-cols-12 items-start">
-          <!-- Left: Altitude Steps -->
-          <div class="lg:col-span-5 space-y-3" id="elevation-steps" role="tablist" aria-label="Elevation stages"></div>
-
-          <!-- Right: Active Stage Detail Card -->
-          <div class="lg:col-span-7">
-            <div class="glass-dark rounded-[2rem] p-7 sm:p-9 shadow-glass-dark">
-              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-5">
-                <div>
-                  <span id="stage-alt" class="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-glacier-300">5,280 FT · BASE CAMP</span>
-                  <h3 id="stage-title" class="mt-1 text-2xl font-semibold text-white">Discovery & Workflow Mapping</h3>
-                </div>
-                <span id="stage-timeline" class="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 font-mono text-[11px] font-medium text-emerald-300">Week 1–2</span>
-              </div>
-
-              <p id="stage-desc" class="mt-5 text-sm leading-relaxed text-slate-300 sm:text-base"></p>
-
-              <!-- SVG Elevation Contour Visualizer -->
-              <div class="mt-6 rounded-2xl border border-white/10 bg-summit-900/70 p-4">
-                <div class="mb-2 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.14em] text-slate-400">
-                  <span>Elevation Gain Profile</span>
-                  <span id="stage-progress-label" class="text-glacier-300">25% Ascent</span>
-                </div>
-                <svg viewBox="0 0 500 105" class="w-full h-24 overflow-visible" aria-hidden="true">
-                  <defs>
-                    <linearGradient id="elevFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
-                      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0"/>
-                    </linearGradient>
-                  </defs>
-                  <!-- Reference contour line -->
-                  <path d="M 10 92 L 130 68 L 260 52 L 385 28 L 490 12" fill="none" stroke="rgba(148,163,184,0.28)" stroke-width="2" stroke-dasharray="4 4"/>
-                  <!-- Dynamic filled area -->
-                  <path id="elev-area" d="M 10 92 L 130 68 L 130 98 L 10 98 Z" fill="url(#elevFill)" style="transition: all 0.5s ease;"/>
-                  <!-- Dynamic active path -->
-                  <path id="elev-line" d="M 10 92 L 130 68" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" style="transition: all 0.5s ease;"/>
-                  <!-- Waypoint nodes -->
-                  <circle cx="130" cy="68" r="5" fill="#0B1220" stroke="#38BDF8" stroke-width="2.5" id="wp-0"/>
-                  <circle cx="260" cy="52" r="5" fill="#0B1220" stroke="#475569" stroke-width="2" id="wp-1"/>
-                  <circle cx="385" cy="28" r="5" fill="#0B1220" stroke="#475569" stroke-width="2" id="wp-2"/>
-                  <circle cx="490" cy="12" r="5.5" fill="#0B1220" stroke="#475569" stroke-width="2" id="wp-3"/>
+            <div class="sxs-hero-actions">
+              <a href="https://calendar.app.google/3bAboSWSBrDPncEB7" target="_blank" rel="noopener noreferrer" class="sxs-btn sxs-btn-primary">
+                <span>Book Discovery Call</span>
+                <svg class="sxs-btn-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true">
+                  <path d="M4 12L12 4M6 4h6v6" />
                 </svg>
-                <div class="flex justify-between font-mono text-[10px] text-slate-400 mt-1">
-                  <span>Start</span>
-                  <span>5,280 ft</span>
-                  <span>11,400 ft</span>
-                  <span>13,200 ft</span>
-                  <span>14,440 ft</span>
-                </div>
-              </div>
-
-              <!-- Key Deliverables -->
-              <div class="mt-6">
-                <div class="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400 mb-3">Key Deliverables</div>
-                <ul id="stage-deliverables" class="grid gap-2.5 sm:grid-cols-2"></ul>
-              </div>
+              </a>
+              <a href="#capabilities" class="sxs-btn sxs-btn-secondary">
+                Explore Capabilities
+              </a>
+            </div>
+            <div class="sxs-hero-meta">
+              <span class="sxs-hero-meta-item"><span class="sxs-meta-dot" aria-hidden="true"></span>15-minute discovery call</span>
+              <span class="sxs-hero-meta-item"><span class="sxs-meta-dot" aria-hidden="true"></span>Live workflows in 2–3 weeks</span>
+              <span class="sxs-hero-meta-item"><span class="sxs-meta-dot" aria-hidden="true"></span>Zero data leakage</span>
             </div>
           </div>
+
+          <aside class="sxs-ledger" aria-label="Representative Operations ROI Ledger">
+            <div class="sxs-ledger-head">
+              <span class="sxs-ledger-label">Operations ROI Ledger</span>
+              <span class="sxs-ledger-year">BENCHMARKS · 2027</span>
+            </div>
+            <div class="sxs-ledger-rows">
+              <div class="sxs-ledger-row">
+                <div>
+                  <div class="sxs-ledger-key">Back-Office &amp; Onboarding</div>
+                  <div class="sxs-ledger-note">Intake, triage, checklists &amp; CRM updates</div>
+                </div>
+                <div class="sxs-ledger-val">15+ hrs/wk</div>
+              </div>
+              <div class="sxs-ledger-row">
+                <div>
+                  <div class="sxs-ledger-key">Module &amp; Code Migrations</div>
+                  <div class="sxs-ledger-note">Automated tests &amp; staged rollouts</div>
+                </div>
+                <div class="sxs-ledger-val">48 / 72 hrs</div>
+              </div>
+              <div class="sxs-ledger-row">
+                <div>
+                  <div class="sxs-ledger-key">Smart Model Cost-Routing</div>
+                  <div class="sxs-ledger-note">Right-size model tier per workflow step</div>
+                </div>
+                <div class="sxs-ledger-val">Up to 60% off</div>
+              </div>
+              <div class="sxs-ledger-row">
+                <div>
+                  <div class="sxs-ledger-key">Time to Production</div>
+                  <div class="sxs-ledger-note">Scoped, staged &amp; verified end-to-end</div>
+                </div>
+                <div class="sxs-ledger-val">2–3 weeks</div>
+              </div>
+            </div>
+            <div class="sxs-ledger-foot">
+              Zero data leakage · Human approval gates · Direct partner delivery
+            </div>
+          </aside>
         </div>
+
+        <svg class="sxs-mountain-rule" viewBox="0 0 1200 28" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M0 24 L180 24 L245 14 L290 21 L360 7 L430 22 L520 22 L595 10 L645 19 L725 5 L805 21 L880 15 L930 24 L1200 24" />
+        </svg>
       </div>
     </section>
 
-    <!-- DEPLOYMENT ARCHITECTURE & ROLE TABS -->
-    <section id="architecture" class="relative bg-alpine-snow py-20 sm:py-28 topo-light">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="mx-auto max-w-3xl text-center reveal">
-          <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1 shadow-sm">
-            <span class="font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-glacier-600">Everywhere You Work · 13,200 FT</span>
-          </div>
-          <h2 class="text-3xl font-semibold tracking-[-0.025em] text-summit-900 sm:text-4xl">
-            Built for Every Surface & Team
-          </h2>
-          <p class="mt-3 text-base text-slate-600">
-            We embed custom agent workflows directly into the environments your organization already relies on — desktop command centers, IDEs, terminals, mobile steering, and programmatic SDKs.
+    <!-- 01 Sample Blueprints & ROI Benchmarks -->
+    <section id="blueprints" class="sxs-section sxs-section-surface">
+      <div class="sxs-container">
+        <div class="sxs-section-head sxs-reveal">
+          <span class="sxs-section-num">01 / Tangible Proof</span>
+          <h2 class="sxs-h2">Sample Blueprints &amp; ROI Benchmarks</h2>
+          <p class="sxs-lead">
+            Practical scopes built for small and mid-market teams that need operational leverage fast — without committing to a six-figure consulting retainer.
           </p>
         </div>
 
-        <!-- Deployment Surfaces Grid -->
-        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4 reveal">
-          <div class="glass-light rounded-3xl p-6 shadow-glass">
-            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-summit-900 text-glacier-300">
-              <i data-lucide="layout-dashboard" class="h-5 w-5"></i>
-            </div>
-            <h3 class="mt-4 text-base font-semibold text-summit-900">Command Center App</h3>
-            <p class="mt-2 text-xs leading-relaxed text-slate-600">
-              Manage parallel agents across workspaces, run scheduled automations, review plans and inline diffs, and inspect live browser previews side-by-side.
+        <div class="sxs-blueprint-grid sxs-reveal">
+          <article class="sxs-blueprint-card">
+            <span class="sxs-blueprint-tag">Blueprint 01 · Modernization</span>
+            <div class="sxs-blueprint-metric">48 modules</div>
+            <div class="sxs-blueprint-unit">migrated in 72 hours</div>
+            <h3 class="sxs-blueprint-title">Legacy Module Modernization</h3>
+            <p class="sxs-blueprint-desc">
+              Map aging application scripts and dependencies, apply clean refactors, and run automated verification before cutover.
             </p>
-          </div>
-          <div class="glass-light rounded-3xl p-6 shadow-glass">
-            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-summit-900 text-emerald-300">
-              <i data-lucide="code-2" class="h-5 w-5"></i>
-            </div>
-            <h3 class="mt-4 text-base font-semibold text-summit-900">IDE & Editor Extensions</h3>
-            <p class="mt-2 text-xs leading-relaxed text-slate-600">
-              Bring autonomous agents, structured implementation plans, and inline diffs directly into VS Code, JetBrains, Xcode, Visual Studio, and other modern editors.
+          </article>
+
+          <article class="sxs-blueprint-card">
+            <span class="sxs-blueprint-tag">Blueprint 02 · Operations</span>
+            <div class="sxs-blueprint-metric">15+ hrs/wk</div>
+            <div class="sxs-blueprint-unit">saved per operations rep</div>
+            <h3 class="sxs-blueprint-title">Back-Office &amp; Onboarding</h3>
+            <p class="sxs-blueprint-desc">
+              Automate client intake, document checks, status reminders, and CRM hygiene so staff handle exceptions, not copy-paste.
             </p>
-          </div>
-          <div class="glass-light rounded-3xl p-6 shadow-glass">
-            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-summit-900 text-sky-300">
-              <i data-lucide="terminal" class="h-5 w-5"></i>
-            </div>
-            <h3 class="mt-4 text-base font-semibold text-summit-900">CLI & Remote Control</h3>
-            <p class="mt-2 text-xs leading-relaxed text-slate-600">
-              Trigger autonomous workflows in local shells, SSH sessions, and CI pipelines — then monitor progress and approve checkpoints remotely from mobile.
+          </article>
+
+          <article class="sxs-blueprint-card">
+            <span class="sxs-blueprint-tag">Blueprint 03 · Cost Control</span>
+            <div class="sxs-blueprint-metric">40–60%</div>
+            <div class="sxs-blueprint-unit">lower cloud &amp; API spend</div>
+            <h3 class="sxs-blueprint-title">Multi-Model Cost Routing</h3>
+            <p class="sxs-blueprint-desc">
+              Route routine sorting and extraction to low-latency models while reserving frontier reasoning only for complex edge cases.
             </p>
-          </div>
-          <div class="glass-light rounded-3xl p-6 shadow-glass">
-            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-summit-900 text-indigo-300">
-              <i data-lucide="blocks" class="h-5 w-5"></i>
-            </div>
-            <h3 class="mt-4 text-base font-semibold text-summit-900">Custom Python SDK & API</h3>
-            <p class="mt-2 text-xs leading-relaxed text-slate-600">
-              Script domain-specific agent harnesses, connect internal enterprise APIs, run automated evaluations, and scale securely on cloud infrastructure.
+          </article>
+
+          <article class="sxs-blueprint-card">
+            <span class="sxs-blueprint-tag">Blueprint 04 · Speed</span>
+            <div class="sxs-blueprint-metric">2–3 weeks</div>
+            <div class="sxs-blueprint-unit">from discovery to live</div>
+            <h3 class="sxs-blueprint-title">Verified Workflow Rollout</h3>
+            <p class="sxs-blueprint-desc">
+              Stage safely against real data, add human approval checkpoints, and ship verified production automation in weeks, not quarters.
             </p>
-          </div>
+          </article>
         </div>
 
-        <!-- Interactive "Built for Every Builder" Role Showcase -->
-        <div class="mt-16 rounded-[2rem] border border-slate-200 bg-white p-6 shadow-elevation sm:p-10 reveal">
-          <div class="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between border-b border-slate-100 pb-6">
-            <div>
-              <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-alpine-pine">Use Cases Across Your Org</span>
-              <h3 class="mt-1.5 text-2xl font-semibold text-summit-900">Practical Impact by Team</h3>
-            </div>
-            <div class="flex flex-wrap gap-2" id="role-tabs" role="tablist" aria-label="Select team role"></div>
-          </div>
-          <div id="role-panel" class="mt-7 grid gap-8 lg:grid-cols-12 items-center"></div>
-        </div>
+        <p class="sxs-benchmark-note">
+          Note: Figures represent sample workflow blueprints and target operational benchmarks. Actual outcomes depend on baseline volume, data quality, and stack complexity.
+        </p>
       </div>
     </section>
 
-    <!-- WHY CHOOSE SCHONE AI SOLUTIONS -->
-    <section id="why-us" class="relative bg-white py-20 sm:py-28 border-t border-slate-200/70">
-      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="grid gap-12 lg:grid-cols-12 items-center">
-          <div class="lg:col-span-5 reveal">
-            <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3.5 py-1">
-              <span class="font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-alpine-pine">Summit Standard · 14,440 FT</span>
-            </div>
-            <h2 class="text-3xl font-semibold tracking-[-0.025em] text-summit-900 sm:text-4xl">
-              Why Enterprises Choose Schone AI Solutions
-            </h2>
-            <p class="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
-              When reliability, architectural rigor, and data stewardship matter, off-the-shelf chat prompts fall short. We engineer durable agentic platforms tailored to real production stakes.
+    <!-- 02 Positioning Pillars -->
+    <section id="approach" class="sxs-section sxs-section-alt">
+      <div class="sxs-container">
+        <div class="sxs-section-head sxs-reveal">
+          <span class="sxs-section-num">02 / Why It Works</span>
+          <h2 class="sxs-h2">Built for Operational Speed and Revenue Protection</h2>
+          <p class="sxs-lead">
+            Most owners don’t need another chat window or experimental slide deck. They need dependable workflows that remove manual drag and protect customer trust.
+          </p>
+        </div>
+
+        <div class="sxs-pillars-grid sxs-reveal">
+          <article class="sxs-pillar-card">
+            <span class="sxs-pillar-index">01</span>
+            <h3 class="sxs-pillar-title">Automate Without Extra Headcount</h3>
+            <p class="sxs-pillar-desc">
+              Offload recurring back-office work, onboarding steps, and release QA so your current team handles higher volume calmly.
             </p>
-            <div class="mt-8">
-              <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-summit-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-glacier-600">
-                Book a Free Consultation
-                <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-              </a>
-            </div>
+          </article>
+
+          <article class="sxs-pillar-card">
+            <span class="sxs-pillar-index">02</span>
+            <h3 class="sxs-pillar-title">Cut Cloud &amp; API Costs by Routing Tasks to the Right Model</h3>
+            <p class="sxs-pillar-desc">
+              Pair economical execution models with deeper reasoning only where needed, backed by hard monthly spend limits.
+            </p>
+          </article>
+
+          <article class="sxs-pillar-card">
+            <span class="sxs-pillar-index">03</span>
+            <h3 class="sxs-pillar-title">Deploy Verified Workflows in Weeks, Not Quarters</h3>
+            <p class="sxs-pillar-desc">
+              Start with a single bottleneck, verify outputs against real data in staging, and go live quickly with clear rollback safety.
+            </p>
+          </article>
+
+          <article class="sxs-pillar-card">
+            <span class="sxs-pillar-index">04</span>
+            <h3 class="sxs-pillar-title">Zero Data Leakage &amp; Human Guardrails</h3>
+            <p class="sxs-pillar-desc">
+              Least-privilege access, non-training defaults, and clear approval stops keep sensitive client and financial records protected.
+            </p>
+          </article>
+        </div>
+
+        <div class="sxs-mission-band sxs-reveal">
+          <div>
+            <h3 class="sxs-mission-title">One brand, one promise: practical 10X leverage.</h3>
+            <p class="sxs-mission-copy">
+              Schone AI Solutions operates at <strong>tenxaisolutions.com</strong> — built for founders, operators, and lean technical teams who want measurable operational speed and direct engineering accountability without enterprise bloat.
+            </p>
           </div>
-
-          <div class="lg:col-span-7 grid gap-4 sm:grid-cols-2 reveal">
-            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:border-glacier-300 hover:bg-white hover:shadow-glass">
-              <div class="flex items-center gap-3">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-sky-100 text-glacier-600">
-                  <i data-lucide="check-circle-2" class="h-5 w-5"></i>
-                </span>
-                <h3 class="text-sm font-semibold text-summit-900">Trust Through Artifacts</h3>
-              </div>
-              <p class="mt-2.5 text-xs leading-relaxed text-slate-600">Every agent generates reviewable task lists, plans, diffs, and browser screenshots so engineers verify logic at a glance.</p>
-            </div>
-
-            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:border-glacier-300 hover:bg-white hover:shadow-glass">
-              <div class="flex items-center gap-3">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-100 text-alpine-pine">
-                  <i data-lucide="lock" class="h-5 w-5"></i>
-                </span>
-                <h3 class="text-sm font-semibold text-summit-900">Zero Data Leakage</h3>
-              </div>
-              <p class="mt-2.5 text-xs leading-relaxed text-slate-600">Enterprise administrative controls, pooled spend governance, and strict defaults ensuring company data is never used for training.</p>
-            </div>
-
-            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:border-glacier-300 hover:bg-white hover:shadow-glass">
-              <div class="flex items-center gap-3">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-100 text-alpine-indigo">
-                  <i data-lucide="network" class="h-5 w-5"></i>
-                </span>
-                <h3 class="text-sm font-semibold text-summit-900">Multi-Model Optionality</h3>
-              </div>
-              <p class="mt-2.5 text-xs leading-relaxed text-slate-600">Combine leading frontier reasoning models with high-speed execution models — route each step to the optimal intelligence tier.</p>
-            </div>
-
-            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:border-glacier-300 hover:bg-white hover:shadow-glass">
-              <div class="flex items-center gap-3">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-200 text-summit-900">
-                  <i data-lucide="git-merge" class="h-5 w-5"></i>
-                </span>
-                <h3 class="text-sm font-semibold text-summit-900">Deep Repo Comprehension</h3>
-              </div>
-              <p class="mt-2.5 text-xs leading-relaxed text-slate-600">Agents learn from feedback, preserve reusable knowledge items, and navigate multi-service legacy or modern repositories smoothly.</p>
-            </div>
-
-            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:border-glacier-300 hover:bg-white hover:shadow-glass">
-              <div class="flex items-center gap-3">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-sky-100 text-glacier-600">
-                  <i data-lucide="zap" class="h-5 w-5"></i>
-                </span>
-                <h3 class="text-sm font-semibold text-summit-900">Parallel Orchestration</h3>
-              </div>
-              <p class="mt-2.5 text-xs leading-relaxed text-slate-600">Spawn asynchronous background agents for bug triage, migrations, and test generation while your core team stays focused.</p>
-            </div>
-
-            <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:border-glacier-300 hover:bg-white hover:shadow-glass">
-              <div class="flex items-center gap-3">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-100 text-alpine-pine">
-                  <i data-lucide="trending-up" class="h-5 w-5"></i>
-                </span>
-                <h3 class="text-sm font-semibold text-summit-900">Compounding ROI</h3>
-              </div>
-              <p class="mt-2.5 text-xs leading-relaxed text-slate-600">Every completed workflow enriches your team's reusable rules, playbooks, and automated evaluations for sustained velocity.</p>
-            </div>
+          <div class="sxs-mission-cta">
+            <a href="https://calendar.app.google/3bAboSWSBrDPncEB7" target="_blank" rel="noopener noreferrer" class="sxs-btn sxs-btn-light">
+              Book Discovery Call
+            </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT & INQUIRY SECTION -->
-    <section id="contact" class="relative overflow-hidden bg-summit-950 py-24 sm:py-32 text-white topo-dark">
-      <!-- Subtle top ridge transition -->
-      <div class="pointer-events-none absolute inset-x-0 top-0 leading-none rotate-180">
-        <svg viewBox="0 0 1440 70" preserveAspectRatio="none" class="block h-10 w-full sm:h-14" aria-hidden="true">
-          <path d="M0,40 L210,12 L420,45 L670,8 L910,38 L1160,14 L1440,36 L1440,70 L0,70 Z" fill="#FFFFFF" />
-        </svg>
-      </div>
+    <!-- 03 Interactive Capabilities -->
+    <section id="capabilities" class="sxs-section sxs-section-surface">
+      <div class="sxs-container">
+        <div class="sxs-section-head-split sxs-reveal">
+          <div class="sxs-section-head">
+            <span class="sxs-section-num">03 / Capabilities</span>
+            <h2 class="sxs-h2">Workflows Built Around Business Results</h2>
+            <p class="sxs-lead">
+              Select any capability to inspect what gets automated, how costs stay controlled, and where human review stays in charge.
+            </p>
+          </div>
 
-      <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-6">
-        <div class="grid gap-12 lg:grid-cols-12 items-start">
-          <!-- Contact Info Column -->
-          <div class="lg:col-span-5 reveal">
-            <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-glacier-400/25 bg-glacier-400/10 px-3.5 py-1">
-              <span class="font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-glacier-200">Base Contact · Let's Climb</span>
+          <div class="sxs-filter-bar" role="tablist" aria-label="Filter capabilities">
+            <button type="button" class="sxs-filter-btn is-active" data-sxs-filter="all" role="tab" aria-selected="true">All (6)</button>
+            <button type="button" class="sxs-filter-btn" data-sxs-filter="operations" role="tab" aria-selected="false">Operations &amp; Revenue</button>
+            <button type="button" class="sxs-filter-btn" data-sxs-filter="governance" role="tab" aria-selected="false">Cost &amp; Governance</button>
+            <button type="button" class="sxs-filter-btn" data-sxs-filter="engineering" role="tab" aria-selected="false">Engineering &amp; QA</button>
+          </div>
+        </div>
+
+        <div id="sxs-cap-grid" class="sxs-cap-grid sxs-reveal"></div>
+      </div>
+    </section>
+
+    <!-- 04 Deployment Process -->
+    <section id="process" class="sxs-section sxs-section-paper">
+      <div class="sxs-container">
+        <div class="sxs-section-head sxs-reveal">
+          <span class="sxs-section-num">04 / Deployment Process</span>
+          <h2 class="sxs-h2">Deploy Verified Workflows in Weeks, Not Quarters</h2>
+          <p class="sxs-lead">
+            A tight four-step path designed for busy owners and operators — moving from one high-friction bottleneck to verified production automation without stalling daily work.
+          </p>
+        </div>
+
+        <div class="sxs-process-grid sxs-reveal">
+          <div id="sxs-process-list" class="sxs-process-list" role="tablist" aria-label="Deployment phases"></div>
+
+          <article class="sxs-process-panel" aria-live="polite">
+            <div class="sxs-process-panel-head">
+              <div>
+                <div id="sxs-process-phase" class="sxs-process-phase"></div>
+                <h3 id="sxs-process-title" class="sxs-process-title"></h3>
+              </div>
+              <span id="sxs-process-badge" class="sxs-process-badge"></span>
             </div>
-            <h2 class="text-3xl font-semibold tracking-[-0.025em] sm:text-4xl">
-              Ready to elevate your engineering velocity?
-            </h2>
-            <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
-              Share your highest-priority bottleneck, legacy migration, or agentic workflow vision. Our team responds directly with a practical technical path forward.
+            <p id="sxs-process-desc" class="sxs-process-desc"></p>
+
+            <div id="sxs-step-bar" class="sxs-step-bar" aria-hidden="true"></div>
+            <div class="sxs-step-caption">
+              <span>Week 1 → Ongoing</span>
+              <span id="sxs-step-caption-right"></span>
+            </div>
+
+            <div class="sxs-deliverables-label">Concrete Deliverables</div>
+            <ul id="sxs-process-deliverables" class="sxs-deliverables-list"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Practical Impact by Team -->
+    <section id="teams" class="sxs-section sxs-section-surface">
+      <div class="sxs-container">
+        <div class="sxs-section-head sxs-reveal">
+          <span class="sxs-section-num">05 / Who We Help</span>
+          <h2 class="sxs-h2">Practical Impact Across Your Team</h2>
+          <p class="sxs-lead">
+            Whether you own the P&amp;L, run day-to-day operations, or maintain core software, each workflow is built to protect margin and cut manual overhead.
+          </p>
+        </div>
+
+        <div class="sxs-role-wrap sxs-reveal">
+          <div id="sxs-role-tabs" class="sxs-role-tabs" role="tablist" aria-label="Select team role"></div>
+          <div id="sxs-role-panel" class="sxs-role-panel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 Discovery Call & Direct Inquiry Form -->
+    <section id="contact" class="sxs-section sxs-section-dark">
+      <div class="sxs-container">
+        <div class="sxs-contact-grid">
+          <div class="sxs-reveal">
+            <span class="sxs-section-num sxs-section-num-dark">06 / Start Here</span>
+            <h2 class="sxs-h2 sxs-h2-dark">Let’s automate your highest-cost bottleneck first.</h2>
+            <p class="sxs-lead sxs-lead-dark">
+              Book a 15-minute discovery call directly on our calendar or send your workflow details using the form. Inquiries deliver straight to our desk — no desktop email client required.
             </p>
 
-            <!-- Direct Email Highlight Card -->
-            <div class="mt-8 rounded-3xl border border-glacier-400/25 bg-gradient-to-br from-glacier-500/10 via-white/[0.03] to-alpine-pine/10 p-6 backdrop-blur-md">
-              <div class="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-glacier-300">Direct Engineering Desk</div>
-              <a href="mailto:tenx@tenxaisolutions.com" class="mt-2 block break-all font-mono text-base font-semibold text-white transition hover:text-glacier-300 sm:text-lg">
-                TENX@TENXAISOLUTIONS.COM
+            <div class="sxs-booking-card">
+              <div class="sxs-booking-kicker">Fastest Option · 15 Minutes</div>
+              <h3 class="sxs-booking-title">Book a Discovery Call</h3>
+              <p class="sxs-booking-copy">
+                Pick a time on our live Google Calendar. We will pinpoint one workflow worth automating now and give you an honest read on scope and payback.
+              </p>
+              <a href="https://calendar.app.google/3bAboSWSBrDPncEB7" target="_blank" rel="noopener noreferrer" class="sxs-btn sxs-btn-light">
+                Book Discovery Call
               </a>
-              <div class="mt-4 flex flex-wrap gap-2.5">
-                <a href="mailto:tenx@tenxaisolutions.com?subject=Schone%20AI%20Solutions%20Inquiry" class="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-semibold text-summit-950 transition hover:bg-glacier-100">
-                  <i data-lucide="mail" class="h-3.5 w-3.5"></i>
-                  Open Email Client
-                </a>
-                <button type="button" id="copy-email-btn" class="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-xs font-medium text-white transition hover:bg-white/15">
-                  <i data-lucide="copy" class="h-3.5 w-3.5"></i>
+            </div>
+
+            <div class="sxs-desk-card">
+              <div class="sxs-booking-kicker">Direct Desk</div>
+              <div class="sxs-desk-email">info@tenxaisolutions.com</div>
+              <div class="sxs-desk-actions">
+                <button type="button" id="sxs-copy-email" class="sxs-btn sxs-btn-outline-dark sxs-btn-sm">
                   Copy Address
                 </button>
               </div>
             </div>
 
-            <div class="mt-8 space-y-4 text-sm text-slate-300">
-              <div class="flex items-center gap-3">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-white/5 border border-white/10 text-glacier-300">
-                  <i data-lucide="globe" class="h-4 w-4"></i>
-                </span>
-                <div>
-                  <div class="text-xs text-slate-400">Domain</div>
-                  <div class="font-mono text-sm text-white">TENXAISOLUTIONS.COM</div>
-                </div>
-              </div>
-              <div class="flex items-center gap-3">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-white/5 border border-white/10 text-emerald-300">
-                  <i data-lucide="map-pin" class="h-4 w-4"></i>
-                </span>
-                <div>
-                  <div class="text-xs text-slate-400">Inspired By</div>
-                  <div class="text-sm text-white">Colorado Front Range · Serving Enterprise Globally</div>
-                </div>
-              </div>
-            </div>
+            <p class="sxs-contact-bridge">
+              <strong>Schone AI Solutions</strong> — Delivering 10X Operational &amp; Engineering Velocity. Domain: <span class="sxs-mono">tenxaisolutions.com</span>. Serving small and mid-market teams remotely from Colorado.
+            </p>
           </div>
 
-          <!-- Client-Side Inquiry Form -->
-          <div class="lg:col-span-7 reveal">
-            <div class="glass-dark rounded-[2rem] p-7 sm:p-9 shadow-glass-dark">
-              <div id="form-container">
-                <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
-                  <div>
-                    <h3 class="text-xl font-semibold text-white">Request a Custom Consultation</h3>
-                    <p class="mt-1 text-xs text-slate-400">Submit your project details to generate a ready-to-send inquiry for our engineering desk.</p>
-                  </div>
-                  <span class="hidden sm:inline-flex rounded-full bg-white/5 border border-white/10 px-3 py-1 font-mono text-[10px] text-glacier-300">10X VELOCITY</span>
-                </div>
-
-                <form id="contact-form" class="space-y-4" novalidate>
-                  <div class="grid gap-4 sm:grid-cols-2">
-                    <div>
-                      <label for="firstName" class="mb-1.5 block text-xs font-medium text-slate-300">First Name <span class="text-glacier-400">*</span></label>
-                      <input id="firstName" name="firstName" type="text" required placeholder="Alex" class="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-sm text-white placeholder-slate-400 outline-none transition focus:border-glacier-400 focus:bg-white/[0.09]" />
-                    </div>
-                    <div>
-                      <label for="lastName" class="mb-1.5 block text-xs font-medium text-slate-300">Last Name <span class="text-glacier-400">*</span></label>
-                      <input id="lastName" name="lastName" type="text" required placeholder="Morgan" class="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-sm text-white placeholder-slate-400 outline-none transition focus:border-glacier-400 focus:bg-white/[0.09]" />
-                    </div>
-                  </div>
-
-                  <div class="grid gap-4 sm:grid-cols-2">
-                    <div>
-                      <label for="email" class="mb-1.5 block text-xs font-medium text-slate-300">Work Email <span class="text-glacier-400">*</span></label>
-                      <input id="email" name="email" type="email" required placeholder="alex@company.com" class="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-sm text-white placeholder-slate-400 outline-none transition focus:border-glacier-400 focus:bg-white/[0.09]" />
-                    </div>
-                    <div>
-                      <label for="company" class="mb-1.5 block text-xs font-medium text-slate-300">Company / Team</label>
-                      <input id="company" name="company" type="text" placeholder="Summit Corp" class="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-sm text-white placeholder-slate-400 outline-none transition focus:border-glacier-400 focus:bg-white/[0.09]" />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label for="focus" class="mb-1.5 block text-xs font-medium text-slate-300">Primary Engagement Focus</label>
-                    <select id="focus" name="focus" class="w-full rounded-xl border border-white/15 bg-summit-800 px-4 py-3 text-sm text-white outline-none transition focus:border-glacier-400">
-                      <option value="Autonomous Multi-Step AI Agents">Autonomous Multi-Step AI Agents</option>
-                      <option value="Agentic Coding & Codebase Migrations">Agentic Coding & Codebase Migrations</option>
-                      <option value="Browser & Tool Automation / QA">Browser & Tool Automation / QA</option>
-                      <option value="Parallel Task Orchestration">Parallel Task Orchestration</option>
-                      <option value="Multi-Model Enterprise Architecture">Multi-Model Enterprise Architecture</option>
-                      <option value="Full-Stack Custom AI Workflow Integration">Full-Stack Custom AI Workflow Integration</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label for="message" class="mb-1.5 block text-xs font-medium text-slate-300">Project Goals & Timeline <span class="text-glacier-400">*</span></label>
-                    <textarea id="message" name="message" rows="4" required placeholder="Tell us about the workflows, systems, or engineering goals you want to elevate..." class="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-3 text-sm text-white placeholder-slate-400 outline-none transition focus:border-glacier-400 focus:bg-white/[0.09] resize-none"></textarea>
-                  </div>
-
-                  <p id="form-error" class="hidden rounded-xl border border-rose-400/30 bg-rose-500/10 px-3.5 py-2 text-xs text-rose-200"></p>
-
-                  <button type="submit" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-glacier-400 via-sky-400 to-alpine-blue px-6 py-3.5 text-sm font-semibold text-summit-950 shadow-lg shadow-glacier-500/20 transition-all hover:-translate-y-0.5 hover:brightness-110">
-                    <span>Submit Inquiry</span>
-                    <i data-lucide="send" class="h-4 w-4"></i>
-                  </button>
-                </form>
+          <div class="sxs-form-card sxs-reveal">
+            <div id="sxs-form-wrap">
+              <div class="sxs-form-head">
+                <h3 class="sxs-form-title">Send a Direct Inquiry</h3>
+                <p class="sxs-form-sub">Submits directly to our engineering desk. We typically reply within one business day.</p>
               </div>
 
-              <!-- Confirmation State -->
-              <div id="form-confirmation" class="hidden text-center py-6">
-                <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-400/30">
-                  <i data-lucide="check-circle-2" class="h-7 w-7"></i>
+              <form id="sxs-contact-form" novalidate>
+                <div class="sxs-hp" aria-hidden="true">
+                  <label for="sxs-honey">Leave this field empty</label>
+                  <input id="sxs-honey" name="_honey" type="text" tabindex="-1" autocomplete="off" />
                 </div>
-                <h3 class="mt-5 text-2xl font-semibold text-white">Inquiry Ready for Ascent</h3>
-                <p class="mt-2.5 max-w-md mx-auto text-sm leading-relaxed text-slate-300">
-                  Thank you, <span id="confirm-name" class="font-semibold text-white"></span>. Your consultation request is ready to send to <a href="mailto:tenx@tenxaisolutions.com" class="font-mono text-glacier-300 underline decoration-glacier-400/50 underline-offset-4 hover:text-white">TENX@TENXAISOLUTIONS.COM</a>.
-                </p>
 
-                <div class="mt-6 mx-auto max-w-md rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-left text-xs space-y-2">
-                  <div class="flex justify-between gap-2">
-                    <span class="text-slate-400">Focus</span>
-                    <span id="confirm-focus" class="font-medium text-white text-right"></span>
+                <div class="sxs-form-row">
+                  <div class="sxs-field">
+                    <label for="sxs-full-name" class="sxs-label">Full Name <span class="sxs-req">*</span></label>
+                    <input id="sxs-full-name" name="fullName" type="text" class="sxs-input" required maxlength="100" autocomplete="name" placeholder="Jordan Taylor" />
                   </div>
-                  <div class="flex justify-between gap-2">
-                    <span class="text-slate-400">Reply To</span>
-                    <span id="confirm-email" class="font-mono text-glacier-300 text-right"></span>
-                  </div>
-                  <div class="border-t border-white/10 pt-2">
-                    <span class="text-slate-400 block mb-1">Summary</span>
-                    <p id="confirm-message" class="text-slate-200 leading-relaxed"></p>
+                  <div class="sxs-field">
+                    <label for="sxs-email" class="sxs-label">Work Email <span class="sxs-req">*</span></label>
+                    <input id="sxs-email" name="email" type="email" class="sxs-input" required maxlength="140" autocomplete="email" placeholder="jordan@company.com" />
                   </div>
                 </div>
 
-                <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
-                  <a id="confirm-mailto" href="mailto:tenx@tenxaisolutions.com" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-summit-950 transition hover:bg-glacier-100">
-                    <i data-lucide="mail" class="h-4 w-4"></i>
-                    Send via Email Client
-                  </a>
-                  <button type="button" id="copy-summary-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-glacier-400/40 bg-glacier-400/10 px-6 py-3 text-sm font-medium text-glacier-200 transition hover:bg-glacier-400/20">
-                    <i data-lucide="copy" class="h-4 w-4"></i>
-                    Copy Summary
-                  </button>
-                  <button type="button" id="reset-form-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-sm font-medium text-white transition hover:bg-white/15">
-                    Submit Another
-                  </button>
+                <div class="sxs-form-row">
+                  <div class="sxs-field">
+                    <label for="sxs-company" class="sxs-label">Company / Team</label>
+                    <input id="sxs-company" name="company" type="text" class="sxs-input" maxlength="120" autocomplete="organization" placeholder="Front Range Supply" />
+                  </div>
+                  <div class="sxs-field">
+                    <label for="sxs-focus" class="sxs-label">Primary Bottleneck</label>
+                    <select id="sxs-focus" name="focus" class="sxs-select">
+                      <option value="Back-Office &amp; Admin Automation">Back-Office &amp; Admin Automation</option>
+                      <option value="Customer Onboarding Workflows">Customer Onboarding Workflows</option>
+                      <option value="API &amp; Cloud Cost Optimization">API &amp; Cloud Cost Optimization</option>
+                      <option value="Automated QA &amp; Release Checks">Automated QA &amp; Release Checks</option>
+                      <option value="Legacy Code &amp; Tool Modernization">Legacy Code &amp; Tool Modernization</option>
+                      <option value="General Discovery">Not sure yet — help prioritize</option>
+                    </select>
+                  </div>
                 </div>
+
+                <div class="sxs-field">
+                  <label for="sxs-message" class="sxs-label">What manual work or risk should we eliminate? <span class="sxs-req">*</span></label>
+                  <textarea id="sxs-message" name="message" class="sxs-textarea" required maxlength="2000" placeholder="Briefly describe the process, hours lost each week, or tools involved..."></textarea>
+                </div>
+
+                <div id="sxs-form-error" class="sxs-form-alert is-hidden" role="alert"></div>
+
+                <button id="sxs-submit-btn" type="submit" class="sxs-btn sxs-btn-light sxs-btn-full">
+                  Send Inquiry
+                </button>
+                <p class="sxs-form-note">Protected by zero-training defaults. Direct delivery to info@tenxaisolutions.com.</p>
+              </form>
+            </div>
+
+            <div id="sxs-form-success" class="sxs-form-success is-hidden" aria-live="polite">
+              <span class="sxs-success-tag">Inquiry Delivered</span>
+              <h3 class="sxs-success-title">Thanks, <span id="sxs-success-name"></span> — we received your note.</h3>
+              <p class="sxs-success-copy">
+                Your inquiry has been routed directly to our desk. We will respond to <strong id="sxs-success-email"></strong> with practical next steps. Want to skip the email back-and-forth?
+              </p>
+              <div class="sxs-success-summary">
+                <strong>Primary Focus:</strong> <span id="sxs-success-focus"></span>
+              </div>
+              <div class="sxs-success-actions">
+                <a href="https://calendar.app.google/3bAboSWSBrDPncEB7" target="_blank" rel="noopener noreferrer" class="sxs-btn sxs-btn-light">
+                  Book Discovery Call
+                </a>
+                <button id="sxs-reset-form" type="button" class="sxs-btn sxs-btn-outline-dark">
+                  Send Another Inquiry
+                </button>
               </div>
             </div>
           </div>
@@ -967,801 +470,90 @@
     </section>
   </main>
 
-  <!-- FOOTER -->
-  <footer class="border-t border-white/10 bg-summit-950 text-slate-400">
-    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-      <div class="grid gap-10 md:grid-cols-12">
-        <div class="md:col-span-5">
-          <div class="flex items-center gap-2.5">
-            <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-glacier-400 to-alpine-pine">
-              <svg viewBox="0 0 28 28" class="h-4 w-4" fill="none" aria-hidden="true">
-                <path d="M3 21L10.5 8.5L14.5 15L18.5 10L25 21H3Z" fill="white"/>
+  <!-- Footer -->
+  <footer class="sxs-footer">
+    <div class="sxs-container">
+      <div class="sxs-footer-grid">
+        <div>
+          <a href="#top" class="sxs-footer-brand">
+            <span class="sxs-brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
+                <path d="M3 18L9.5 7L13 12.5L16.2 8.5L21 18H3Z" fill="currentColor" />
               </svg>
             </span>
-            <span class="text-base font-semibold tracking-tight text-white">Schone AI Solutions</span>
-          </div>
-          <p class="mt-4 max-w-sm text-xs leading-relaxed text-slate-400">
-            Custom-tailored autonomous AI agents, agentic engineering workflows, browser-verified automation, and multi-model enterprise orchestration. Always climbing and striving for greatness.
-          </p>
-          <a href="mailto:tenx@tenxaisolutions.com" class="mt-4 inline-flex items-center gap-1.5 font-mono text-xs text-glacier-300 transition hover:text-white">
-            <i data-lucide="mail" class="h-3.5 w-3.5"></i>
-            TENX@TENXAISOLUTIONS.COM
+            <span>Schone AI Solutions</span>
           </a>
+          <p class="sxs-footer-bridge">
+            Schone AI Solutions — Delivering 10X Operational &amp; Engineering Velocity. Practical AI automation for growing businesses that value speed, cost control, and data protection.
+          </p>
+          <div class="sxs-footer-domain">tenxaisolutions.com · info@tenxaisolutions.com</div>
         </div>
 
-        <div class="md:col-span-2">
-          <h4 class="text-xs font-semibold uppercase tracking-[0.14em] text-white">Pages</h4>
-          <ul class="mt-4 space-y-2.5 text-xs">
-            <li><a href="#home" class="transition hover:text-white">Home</a></li>
-            <li><a href="#pillars" class="transition hover:text-white">Approach</a></li>
-            <li><a href="#capabilities" class="transition hover:text-white">Capabilities</a></li>
-            <li><a href="#elevation" class="transition hover:text-white">Elevation Journey</a></li>
-            <li><a href="#contact" class="transition hover:text-white">Contact</a></li>
+        <div>
+          <h4 class="sxs-footer-col-title">Navigation</h4>
+          <ul class="sxs-footer-list">
+            <li><a href="#blueprints">Blueprints</a></li>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#teams">Teams</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
 
-        <div class="md:col-span-2">
-          <h4 class="text-xs font-semibold uppercase tracking-[0.14em] text-white">Legal</h4>
-          <ul class="mt-4 space-y-2.5 text-xs">
-            <li><button type="button" data-legal="privacy" class="legal-btn transition hover:text-white">Privacy Policy</button></li>
-            <li><button type="button" data-legal="terms" class="legal-btn transition hover:text-white">Terms of Service</button></li>
+        <div>
+          <h4 class="sxs-footer-col-title">Actions</h4>
+          <ul class="sxs-footer-list">
+            <li><a href="https://calendar.app.google/3bAboSWSBrDPncEB7" target="_blank" rel="noopener noreferrer">Book Discovery Call</a></li>
+            <li><a href="#capabilities">Explore Capabilities</a></li>
+            <li><a href="#contact">Direct Inquiry Form</a></li>
           </ul>
         </div>
 
-        <div class="md:col-span-3">
-          <h4 class="text-xs font-semibold uppercase tracking-[0.14em] text-white">Get In Touch</h4>
-          <ul class="mt-4 space-y-2.5 text-xs">
-            <li class="font-mono text-slate-300">TENXAISOLUTIONS.COM</li>
-            <li><a href="mailto:tenx@tenxaisolutions.com" class="font-mono text-glacier-300 hover:text-white">TENX@TENXAISOLUTIONS.COM</a></li>
-            <li class="text-slate-400">Colorado Alpine Spirit · Remote-First Enterprise</li>
+        <div>
+          <h4 class="sxs-footer-col-title">Legal</h4>
+          <ul class="sxs-footer-list">
+            <li><button type="button" class="sxs-footer-text-btn" data-sxs-legal="privacy">Privacy Policy</button></li>
+            <li><button type="button" class="sxs-footer-text-btn" data-sxs-legal="terms">Terms of Service</button></li>
           </ul>
         </div>
       </div>
 
-      <div class="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-8 text-xs text-slate-500 sm:flex-row">
-        <span>&copy; 2026 Schone AI Solutions. All rights reserved.</span>
-        <span class="font-mono text-[11px] text-slate-500">ELEV. 14,440 FT · ALWAYS CLIMBING</span>
+      <div class="sxs-footer-bottom">
+        <span>&copy; 2027 Schone AI Solutions. All rights reserved.</span>
+        <span class="sxs-mono">tenxaisolutions.com · Zero Data Leakage Standard</span>
       </div>
     </div>
   </footer>
 
-  <!-- CAPABILITY DETAIL MODAL -->
-  <div id="cap-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-summit-950/75 p-4 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="cap-modal-title">
-    <div class="relative w-full max-w-xl rounded-3xl border border-slate-200 bg-white p-6 shadow-2xl sm:p-8">
-      <button type="button" id="cap-modal-close" aria-label="Close modal" class="absolute right-5 top-5 inline-flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-slate-200 hover:text-summit-900">
-        <i data-lucide="x" class="h-4 w-4"></i>
-      </button>
-      <div class="flex items-center gap-3.5">
-        <div id="cap-modal-icon" class="flex h-12 w-12 items-center justify-center rounded-2xl bg-summit-900 text-glacier-300"></div>
-        <div>
-          <span id="cap-modal-tag" class="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-glacier-600"></span>
-          <h3 id="cap-modal-title" class="text-xl font-semibold text-summit-900"></h3>
-        </div>
+  <!-- Capability Spec Modal -->
+  <div id="sxs-cap-modal" class="sxs-modal" role="dialog" aria-modal="true" aria-labelledby="sxs-cap-modal-title">
+    <div class="sxs-modal-dialog">
+      <button type="button" class="sxs-modal-close" data-sxs-close="sxs-cap-modal" aria-label="Close specification modal">&times;</button>
+      <span id="sxs-cap-modal-tag" class="sxs-modal-kicker"></span>
+      <h3 id="sxs-cap-modal-title" class="sxs-modal-title"></h3>
+      <p id="sxs-cap-modal-desc" class="sxs-modal-body"></p>
+      <div class="sxs-modal-points-box">
+        <div class="sxs-modal-points-title">What Gets Delivered</div>
+        <ul id="sxs-cap-modal-points" class="sxs-modal-points"></ul>
       </div>
-      <p id="cap-modal-desc" class="mt-5 text-sm leading-relaxed text-slate-600"></p>
-      <div class="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4">
-        <div class="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 mb-2.5">What We Deliver</div>
-        <ul id="cap-modal-points" class="space-y-2 text-xs text-slate-700"></ul>
-      </div>
-      <div class="mt-6 flex flex-wrap justify-end gap-3">
-        <button type="button" id="cap-modal-cancel" class="rounded-full border border-slate-300 px-5 py-2.5 text-xs font-medium text-slate-700 transition hover:bg-slate-50">Close</button>
-        <a id="cap-modal-cta" href="#contact" class="inline-flex items-center gap-1.5 rounded-full bg-summit-900 px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-glacier-600">
-          Discuss This Capability
-          <i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
-        </a>
+      <div class="sxs-modal-actions">
+        <button type="button" class="sxs-btn sxs-btn-secondary sxs-btn-sm" data-sxs-close="sxs-cap-modal">Close</button>
+        <a href="https://calendar.app.google/3bAboSWSBrDPncEB7" target="_blank" rel="noopener noreferrer" class="sxs-btn sxs-btn-primary sxs-btn-sm">Book Discovery Call</a>
       </div>
     </div>
   </div>
 
-  <!-- LEGAL MODAL -->
-  <div id="legal-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-summit-950/75 p-4 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title">
-    <div class="relative w-full max-w-lg rounded-3xl border border-slate-200 bg-white p-6 shadow-2xl sm:p-8">
-      <button type="button" id="legal-modal-close" aria-label="Close legal dialog" class="absolute right-5 top-5 inline-flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition hover:bg-slate-200 hover:text-summit-900">
-        <i data-lucide="x" class="h-4 w-4"></i>
-      </button>
-      <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-glacier-600">Schone AI Solutions</span>
-      <h3 id="legal-modal-title" class="mt-1 text-xl font-semibold text-summit-900"></h3>
-      <div id="legal-modal-body" class="mt-4 space-y-3 text-xs leading-relaxed text-slate-600"></div>
-      <div class="mt-6 flex justify-end">
-        <button type="button" id="legal-modal-done" class="rounded-full bg-summit-900 px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-summit-800">Close</button>
+  <!-- Legal Modal -->
+  <div id="sxs-legal-modal" class="sxs-modal" role="dialog" aria-modal="true" aria-labelledby="sxs-legal-modal-title">
+    <div class="sxs-modal-dialog">
+      <button type="button" class="sxs-modal-close" data-sxs-close="sxs-legal-modal" aria-label="Close legal dialog">&times;</button>
+      <span class="sxs-modal-kicker">Schone AI Solutions</span>
+      <h3 id="sxs-legal-modal-title" class="sxs-modal-title"></h3>
+      <div id="sxs-legal-modal-body" class="sxs-modal-body"></div>
+      <div class="sxs-modal-actions">
+        <button type="button" class="sxs-btn sxs-btn-primary sxs-btn-sm" data-sxs-close="sxs-legal-modal">Close</button>
       </div>
     </div>
   </div>
-
-  <script>
-    // ---- DATA: Core Capabilities (100% Schone AI Solutions custom framing) ----
-    const capabilities = [
-      {
-        id: 'autonomous-agents',
-        category: 'agents',
-        tag: 'AGENTS & AUTONOMY',
-        icon: 'bot',
-        title: 'Autonomous Multi-Step AI Agents',
-        short: 'Task-oriented agents that independently plan, execute, test, and verify complex objectives from start to finish.',
-        desc: 'We architect autonomous agents capable of decomposing high-level engineering and operations goals into structured execution graphs. Agents operate across editors, terminals, APIs, and browsers with explicit permission gates and self-correcting verification loops.',
-        points: [
-          'End-to-end issue reproduction, fix authoring, and automated test generation',
-          'Configurable permission presets and human approval gates for sensitive actions',
-          'Persistent context carry-over across multi-stage workflows and sessions',
-          'Seamless escalation paths when human architectural judgment is required',
-        ],
-      },
-      {
-        id: 'agentic-coding',
-        category: 'engineering',
-        tag: 'SOFTWARE WORKFLOWS',
-        icon: 'code-xml',
-        title: 'Agentic Coding & Migrations',
-        short: 'Accelerate full-stack builds, legacy codebase migrations, technical debt burndown, and incident root-cause triage.',
-        desc: 'Move beyond line-by-line autocomplete to coordinated, repository-wide software engineering. Our custom workflows handle multi-file refactors, framework upgrades, SQL/data pipeline engineering, and automated regression prevention.',
-        points: [
-          'Automated backlog burndown and legacy-to-modern codebase migrations',
-          'Inline visual diffs with clean commit-ready implementation summaries',
-          'Deep incident triage pairing log analysis with targeted patch validation',
-          'Data pipeline design, query optimization, and schema verification',
-        ],
-      },
-      {
-        id: 'browser-automation',
-        category: 'engineering',
-        tag: 'VERIFICATION & QA',
-        icon: 'monitor-check',
-        title: 'Browser & Tool Automation',
-        short: 'Built-in live browser agents that inspect UI flows, catch console errors, verify layouts, and execute web tasks.',
-        desc: 'Every web application and internal portal deserves live verification. We build browser-enabled agent workflows that navigate running builds, test interactive states across screen sizes, inspect runtime logs, and capture visual proof automatically.',
-        points: [
-          'Automated end-to-end UI validation with viewport screenshots and DOM checks',
-          'Runtime console error detection and responsive layout audits',
-          'Multi-step internal tool orchestration and form/workflow automation',
-          'Safe domain allowlists and manual takeover controls at any step',
-        ],
-      },
-      {
-        id: 'parallel-orchestration',
-        category: 'agents',
-        tag: 'ORCHESTRATION',
-        icon: 'layers',
-        title: 'Parallel Task Orchestration',
-        short: 'Command-center coordination of multiple asynchronous agents and recurring scheduled automations across workspaces.',
-        desc: 'Stop bottlenecking engineering on one sequential thread. Schone AI deploys orchestration environments where teams spawn, observe, and steer specialized subagents in parallel — running maintenance, QA, and feature builds simultaneously.',
-        points: [
-          'Asynchronous background workers and specialized subagent delegation',
-          'Recurring scheduled automations for continuous repo health and audits',
-          'Unified command surface tracking active tasks, diffs, and statuses',
-          'Desktop-to-mobile steering to approve or adjust tasks on the move',
-        ],
-      },
-      {
-        id: 'multi-model',
-        category: 'enterprise',
-        tag: 'INTELLIGENCE ROUTING',
-        icon: 'cpu',
-        title: 'Multi-Model Intelligence',
-        short: 'Model-agnostic routing pairing frontier reasoning engines with ultra-fast execution models — zero vendor lock-in.',
-        desc: 'Different engineering steps demand different cognitive profiles. We design flexible model orchestration layers that match deep architectural planning to flagship reasoning models while routing iterative edits and bulk checks to fast, cost-efficient tiers.',
-        points: [
-          'Dynamic per-task model selection and tunable thinking depth',
-          'Clean fallback chains across leading frontier model providers',
-          'Cost and latency optimization with enterprise usage caps',
-          'Future-proof abstractions that adopt stronger models without rewrites',
-        ],
-      },
-      {
-        id: 'codebase-knowledge',
-        category: 'engineering',
-        tag: 'CONTEXT & MEMORY',
-        icon: 'book-open-check',
-        title: 'Codebase Understanding & Knowledge',
-        short: 'Deep repository comprehension paired with evolving team knowledge bases that learn from every review cycle.',
-        desc: 'Our systems treat organizational learning as a core primitive. Agents index architecture conventions, design tokens, API contracts, and past engineering feedback into structured knowledge items so every future task starts smarter.',
-        points: [
-          'Cross-repository dependency mapping and architectural impact analysis',
-          'Persistent team knowledge bases capturing patterns, rules, and snippets',
-          'Automated developer onboarding guides generated from live codebases',
-          'Continuous refinement driven by engineer review feedback',
-        ],
-      },
-      {
-        id: 'artifact-verification',
-        category: 'agents',
-        tag: 'TRUST & GOVERNANCE',
-        icon: 'file-check-2',
-        title: 'Artifact Verification & Feedback',
-        short: 'Reviewable plans, task checklists, walkthroughs, and visual snapshots — leave inline comments without pausing flow.',
-        desc: 'Trust requires visibility. Instead of opaque black-box edits, our agents produce clean structured artifacts: pre-implementation plans, live progress checklists, inline diffs, and completion walkthroughs where teams comment directly like a living doc.',
-        points: [
-          'Pre-implementation architectural plans reviewed before broad code changes',
-          'Inline artifact commenting that steers running workflows mid-flight',
-          'Automated visual and test-run walkthroughs archived for auditability',
-          'Clear separation between proposed diffs, approved runs, and deployed state',
-        ],
-      },
-      {
-        id: 'enterprise-integration',
-        category: 'enterprise',
-        tag: 'ENTERPRISE SYSTEMS',
-        icon: 'workflow',
-        title: 'Custom Enterprise Integration',
-        short: 'Embed bespoke Python SDK harnesses, CI/CD hooks, cloud APIs, and strict admin controls directly into your stack.',
-        desc: 'From startups to regulated enterprises, we deliver production-ready integrations across your existing developer toolchain — backed by pooled governance, granular spend controls, and strict data-privacy guarantees.',
-        points: [
-          'Custom Python SDK scripting and automated evaluation harnesses',
-          'CI/CD pipeline integration, SSH/terminal automation, and cloud API hooks',
-          'Centralized admin controls, pooled quotas, and enterprise spend limits',
-          'Strict default policies ensuring company data is never used for training',
-        ],
-      },
-    ];
-
-    // ---- DATA: Elevation Journey ----
-    const elevationStages = [
-      {
-        alt: '5,280 FT',
-        zone: 'BASE CAMP',
-        title: 'Discovery & Workflow Mapping',
-        timeline: 'Week 1–2',
-        progress: '25% Ascent',
-        pathD: 'M 10 92 L 130 68',
-        areaD: 'M 10 92 L 130 68 L 130 98 L 10 98 Z',
-        desc: 'Like staging at Denver’s mile-high elevation before heading into the high country, we map your engineering bottlenecks, repository topology, security boundaries, and highest-leverage automation opportunities.',
-        deliverables: [
-          'Executive AI readiness & workflow audit',
-          'Security, privacy & permission boundary blueprint',
-          'Prioritized automation backlog ranked by ROI',
-          'Multi-model selection & governance strategy',
-        ],
-      },
-      {
-        alt: '11,400 FT',
-        zone: 'TIMBERLINE',
-        title: 'Architecture & Knowledge Foundation',
-        timeline: 'Week 3–4',
-        progress: '50% Ascent',
-        pathD: 'M 10 92 L 130 68 L 260 52',
-        areaD: 'M 10 92 L 130 68 L 260 52 L 260 98 L 10 98 Z',
-        desc: 'Above the treeline, clarity matters most. We design your custom agent harnesses, persistent codebase knowledge items, tool integrations, and artifact review standards so every agent reflects how your senior engineers work.',
-        deliverables: [
-          'Structured repository rules & knowledge base',
-          'Custom Python SDK / CLI / IDE integration setup',
-          'Artifact templates (plans, diffs, walkthroughs)',
-          'Evaluation test suite for reliable output scoring',
-        ],
-      },
-      {
-        alt: '13,200 FT',
-        zone: 'ALPINE RIDGE',
-        title: 'Autonomous Execution & Verification',
-        timeline: 'Week 5–8',
-        progress: '78% Ascent',
-        pathD: 'M 10 92 L 130 68 L 260 52 L 385 28',
-        areaD: 'M 10 92 L 130 68 L 260 52 L 385 28 L 385 98 L 10 98 Z',
-        desc: 'We deploy parallel autonomous agents directly into live engineering sprints — executing migrations, bug triage, SQL pipelines, and browser-verified QA flows with tight human-in-the-loop artifact feedback.',
-        deliverables: [
-          'Live parallel agent workspaces & subagent routing',
-          'Automated browser UI & console-error QA verification',
-          'Scheduled background maintenance & triage jobs',
-          'Engineering team onboarding & steering playbooks',
-        ],
-      },
-      {
-        alt: '14,440 FT',
-        zone: 'SUMMIT',
-        title: 'Enterprise Scale & Continuous Climb',
-        timeline: 'Ongoing',
-        progress: '100% Summit',
-        pathD: 'M 10 92 L 130 68 L 260 52 L 385 28 L 490 12',
-        areaD: 'M 10 92 L 130 68 L 260 52 L 385 28 L 490 12 L 490 98 L 10 98 Z',
-        desc: 'Reaching the summit is a launchpad, not a finish line. We expand orchestration across product, platform, data, and operations teams — continuously calibrating model routing, evaluations, and enterprise guardrails as capabilities evolve.',
-        deliverables: [
-          'Organization-wide rollout & pooled quota controls',
-          'Cross-functional workflow expansion beyond code',
-          'Continuous model benchmarking & cost optimization',
-          'Dedicated partner advisory & architecture upgrades',
-        ],
-      },
-    ];
-
-    // ---- DATA: Practical Impact by Team ----
-    const roles = [
-      {
-        id: 'eng',
-        label: 'Engineering Leaders',
-        headline: 'Turn backlog drag into predictable shipping velocity',
-        summary: 'Delegate long-running maintenance, multi-repo upgrades, and test coverage campaigns to parallel background agents while keeping senior architects in control through inspectable plans and diffs.',
-        bullets: [
-          'Legacy framework & runtime migrations with automated verification',
-          'Centralized spend caps, permission policies, and model governance',
-          'Real-time visibility into plan artifacts, task progress, and walkthroughs',
-        ],
-        metricLabel: 'PRIMARY LEVER',
-        metricVal: 'Parallel Execution',
-        metricSub: 'Multiple asynchronous workspaces advancing simultaneously',
-      },
-      {
-        id: 'builders',
-        label: 'Full-Stack Builders',
-        headline: 'Ship complete features with live browser proof',
-        summary: 'Move seamlessly from architectural plan to working code, automated tests, and live viewport screenshots — catching layout and console issues inside one cohesive workflow.',
-        bullets: [
-          'Inline IDE assistance, terminal commands, and visual diff reviews',
-          'Browser-driven QA verifying responsive behavior and user flows',
-          'Fast prototyping backed by production-grade code conventions',
-        ],
-        metricLabel: 'PRIMARY LEVER',
-        metricVal: 'Closed-Loop QA',
-        metricSub: 'Plan, build, test, and inspect without manual context switching',
-      },
-      {
-        id: 'data',
-        label: 'Platform & Data Ops',
-        headline: 'Stabilize pipelines and resolve incidents faster',
-        summary: 'Automate SQL engineering, root-cause log triage, scheduled health checks, and runbook execution with repeatable agent workflows that document every step.',
-        bullets: [
-          'Automated incident reproduction and patch verification pipelines',
-          'Recurring scheduled automations for schema, security, and drift checks',
-          'Programmatic Python SDK scripts wired directly into CI/CD',
-        ],
-        metricLabel: 'PRIMARY LEVER',
-        metricVal: '24/7 Automation',
-        metricSub: 'Scheduled background agents keeping infrastructure resilient',
-      },
-      {
-        id: 'strategy',
-        label: 'Product & Strategy',
-        headline: 'Bridge specs, prototypes, and technical delivery',
-        summary: 'Convert product specs directly into interactive proofs-of-concept, clear trade-off briefings, and implementation-ready roadmaps that align engineering and leadership instantly.',
-        bullets: [
-          'Rapid full-stack prototypes validated in real browser views',
-          'Structured artifact summaries readable by technical & executive peers',
-          'Cross-functional workflows uniting research, docs, and delivery',
-        ],
-        metricLabel: 'PRIMARY LEVER',
-        metricVal: 'Spec-to-Demo Speed',
-        metricSub: 'Compress discovery cycles with tangible, reviewable artifacts',
-      },
-    ];
-
-    // ---- STATE ----
-    let currentFilter = 'all';
-    let currentStage = 0;
-    let currentRole = 'eng';
-
-    // ---- HELPERS ----
-    function showToast(msg) {
-      const toast = document.getElementById('toast');
-      const toastMsg = document.getElementById('toast-message');
-      toastMsg.textContent = msg;
-      toast.classList.remove('opacity-0', 'translate-y-4');
-      toast.classList.add('opacity-100', 'translate-y-0');
-      clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => {
-        toast.classList.remove('opacity-100', 'translate-y-0');
-        toast.classList.add('opacity-0', 'translate-y-4');
-      }, 2800);
-    }
-
-    function copyText(text, successMsg) {
-      const msg = successMsg || ('Copied ' + text);
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
-      } else {
-        fallbackCopy(text, msg);
-      }
-    }
-
-    function fallbackCopy(text, successMsg) {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.left = '-9999px';
-      document.body.appendChild(ta);
-      ta.focus();
-      ta.select();
-      try {
-        document.execCommand('copy');
-        showToast(successMsg || ('Copied ' + text));
-      } catch (e) {
-        showToast('Copy unavailable — please select text manually');
-      }
-      document.body.removeChild(ta);
-    }
-
-    // ---- RENDER CAPABILITIES ----
-    function renderCapabilities() {
-      const grid = document.getElementById('capabilities-grid');
-      const items = currentFilter === 'all' ? capabilities : capabilities.filter(c => c.category === currentFilter);
-      grid.innerHTML = items.map(item => `
-        <button type="button" data-cap-id="${item.id}" class="cap-card group text-left rounded-3xl border border-slate-200 bg-slate-50/60 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-glacier-300 hover:bg-white hover:shadow-elevation focus:outline-none focus:ring-2 focus:ring-glacier-400">
-          <div class="flex items-center justify-between">
-            <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-summit-900 text-glacier-300 transition-transform duration-300 group-hover:scale-105">
-              <i data-lucide="${item.icon}" class="h-5 w-5"></i>
-            </span>
-            <span class="font-mono text-[10px] font-medium uppercase tracking-[0.14em] text-slate-400 group-hover:text-glacier-600 transition-colors">Inspect</span>
-          </div>
-          <div class="mt-5 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-glacier-600">${item.tag}</div>
-          <h3 class="mt-1.5 text-base font-semibold leading-snug text-summit-900">${item.title}</h3>
-          <p class="mt-2 text-xs leading-relaxed text-slate-600">${item.short}</p>
-          <div class="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-summit-900 group-hover:text-glacier-600 transition-colors">
-            <span>View specs</span>
-            <i data-lucide="arrow-up-right" class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
-          </div>
-        </button>
-      `).join('');
-
-      lucide.createIcons();
-
-      grid.querySelectorAll('.cap-card').forEach(btn => {
-        btn.addEventListener('click', () => openCapModal(btn.dataset.capId));
-      });
-    }
-
-    function openCapModal(id) {
-      const cap = capabilities.find(c => c.id === id);
-      if (!cap) return;
-      document.getElementById('cap-modal-tag').textContent = cap.tag;
-      document.getElementById('cap-modal-title').textContent = cap.title;
-      document.getElementById('cap-modal-desc').textContent = cap.desc;
-      document.getElementById('cap-modal-icon').innerHTML = `<i data-lucide="${cap.icon}" class="h-6 w-6"></i>`;
-      document.getElementById('cap-modal-points').innerHTML = cap.points.map(p => `
-        <li class="flex items-start gap-2.5">
-          <i data-lucide="check" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-alpine-pine"></i>
-          <span>${p}</span>
-        </li>
-      `).join('');
-      const modal = document.getElementById('cap-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      document.body.classList.add('overflow-hidden');
-      lucide.createIcons();
-
-      // Pre-select focus dropdown when clicking CTA
-      document.getElementById('cap-modal-cta').onclick = () => {
-        closeCapModal();
-        const focusEl = document.getElementById('focus');
-        if (focusEl) {
-          const match = Array.from(focusEl.options).find(o => o.value.toLowerCase().includes(cap.title.split(' ')[0].toLowerCase()));
-          if (match) focusEl.value = match.value;
-        }
-      };
-    }
-
-    function closeCapModal() {
-      const modal = document.getElementById('cap-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-      document.body.classList.remove('overflow-hidden');
-    }
-
-    // ---- RENDER ELEVATION JOURNEY ----
-    function renderElevation() {
-      const stepsEl = document.getElementById('elevation-steps');
-      stepsEl.innerHTML = elevationStages.map((st, idx) => `
-        <button type="button" data-stage="${idx}" role="tab" aria-selected="${idx === currentStage}" class="stage-btn ${idx === currentStage ? 'active' : ''} w-full rounded-2xl border border-white/10 bg-white/[0.03] p-4 sm:p-5 text-left transition-all hover:border-glacier-400/40 hover:bg-white/[0.06]">
-          <div class="flex items-center gap-3.5">
-            <span class="stage-dot h-2.5 w-2.5 shrink-0 rounded-full bg-slate-500 transition-all"></span>
-            <div class="flex-1 min-w-0">
-              <div class="flex items-center justify-between gap-2">
-                <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] ${idx === currentStage ? 'text-glacier-300' : 'text-slate-400'}">${st.alt} · ${st.zone}</span>
-                <span class="font-mono text-[10px] text-slate-400">${st.timeline}</span>
-              </div>
-              <div class="mt-1 text-sm font-semibold text-white">${st.title}</div>
-            </div>
-          </div>
-        </button>
-      `).join('');
-
-      stepsEl.querySelectorAll('.stage-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          currentStage = Number(btn.dataset.stage);
-          renderElevation();
-        });
-      });
-
-      const active = elevationStages[currentStage];
-      document.getElementById('stage-alt').textContent = `${active.alt} · ${active.zone}`;
-      document.getElementById('stage-title').textContent = active.title;
-      document.getElementById('stage-timeline').textContent = active.timeline;
-      document.getElementById('stage-desc').textContent = active.desc;
-      document.getElementById('stage-progress-label').textContent = active.progress;
-      document.getElementById('elev-line').setAttribute('d', active.pathD);
-      document.getElementById('elev-area').setAttribute('d', active.areaD);
-
-      for (let i = 0; i < 4; i++) {
-        const dot = document.getElementById(`wp-${i}`);
-        if (!dot) continue;
-        if (i <= currentStage) {
-          dot.setAttribute('stroke', '#38BDF8');
-          dot.setAttribute('fill', i === currentStage ? '#38BDF8' : '#0B1220');
-        } else {
-          dot.setAttribute('stroke', '#475569');
-          dot.setAttribute('fill', '#0B1220');
-        }
-      }
-
-      document.getElementById('stage-deliverables').innerHTML = active.deliverables.map(d => `
-        <li class="flex items-start gap-2.5 rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5 text-xs text-slate-200">
-          <i data-lucide="check-circle-2" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-glacier-400"></i>
-          <span>${d}</span>
-        </li>
-      `).join('');
-
-      lucide.createIcons();
-    }
-
-    // ---- RENDER ROLE TABS ----
-    function renderRoles() {
-      const tabsEl = document.getElementById('role-tabs');
-      tabsEl.innerHTML = roles.map(r => `
-        <button type="button" data-role="${r.id}" role="tab" aria-selected="${r.id === currentRole}" class="rounded-full px-4 py-2 text-xs font-semibold transition-all ${r.id === currentRole ? 'bg-summit-900 text-white shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-summit-900'}">
-          ${r.label}
-        </button>
-      `).join('');
-
-      tabsEl.querySelectorAll('button').forEach(btn => {
-        btn.addEventListener('click', () => {
-          currentRole = btn.dataset.role;
-          renderRoles();
-        });
-      });
-
-      const r = roles.find(x => x.id === currentRole);
-      document.getElementById('role-panel').innerHTML = `
-        <div class="lg:col-span-7">
-          <h4 class="text-xl font-semibold text-summit-900 sm:text-2xl">${r.headline}</h4>
-          <p class="mt-3 text-sm leading-relaxed text-slate-600">${r.summary}</p>
-          <ul class="mt-5 space-y-2.5">
-            ${r.bullets.map(b => `
-              <li class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
-                <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-alpine-pine"></i>
-                <span>${b}</span>
-              </li>
-            `).join('')}
-          </ul>
-        </div>
-        <div class="lg:col-span-5">
-          <div class="rounded-3xl bg-gradient-to-br from-summit-900 via-summit-800 to-sky-950 p-7 text-white shadow-lg">
-            <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-glacier-300">${r.metricLabel}</span>
-            <div class="mt-2 text-3xl font-semibold tracking-tight text-white">${r.metricVal}</div>
-            <p class="mt-2 text-xs leading-relaxed text-slate-300">${r.metricSub}</p>
-            <div class="mt-6 pt-5 border-t border-white/10">
-              <a href="#contact" class="inline-flex items-center gap-1.5 text-xs font-semibold text-glacier-300 hover:text-white transition">
-                <span>Tailor this for your team</span>
-                <i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      `;
-      lucide.createIcons();
-    }
-
-    // ---- LEGAL MODAL ----
-    const legalContent = {
-      privacy: {
-        title: 'Privacy Policy',
-        body: [
-          'Schone AI Solutions respects your privacy. Information entered into the inquiry form on this website remains locally in your browser session unless you explicitly choose to email it via your mail client to tenx@tenxaisolutions.com.',
-          'For client engagements, we enforce strict data-governance defaults: your proprietary repositories, prompts, and operational artifacts are never sold and are never used to train external foundation models.',
-          'For privacy inquiries or data requests, contact tenx@tenxaisolutions.com.',
-        ],
-      },
-      terms: {
-        title: 'Terms of Service',
-        body: [
-          'This website presents the service offerings, engineering methodologies, and architectural capabilities of Schone AI Solutions (tenxaisolutions.com).',
-          'All project scopes, timelines, SLA commitments, and deliverables are finalized strictly through mutually signed Statements of Work and Master Services Agreements.',
-          'All branding, custom layouts, and written materials are the intellectual property of Schone AI Solutions. Questions may be directed to tenx@tenxaisolutions.com.',
-        ],
-      },
-    };
-
-    function openLegalModal(type) {
-      const data = legalContent[type];
-      if (!data) return;
-      document.getElementById('legal-modal-title').textContent = data.title;
-      document.getElementById('legal-modal-body').innerHTML = data.body.map(p => `<p>${p}</p>`).join('');
-      const modal = document.getElementById('legal-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      document.body.classList.add('overflow-hidden');
-    }
-
-    function closeLegalModal() {
-      const modal = document.getElementById('legal-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-      document.body.classList.remove('overflow-hidden');
-    }
-
-    // ---- INIT ----
-    document.addEventListener('DOMContentLoaded', () => {
-      renderCapabilities();
-      renderElevation();
-      renderRoles();
-      lucide.createIcons();
-
-      // Capability filter buttons
-      document.querySelectorAll('.cap-tab').forEach(tab => {
-        tab.addEventListener('click', () => {
-          document.querySelectorAll('.cap-tab').forEach(t => t.classList.remove('active'));
-          tab.classList.add('active');
-          currentFilter = tab.dataset.filter;
-          renderCapabilities();
-        });
-      });
-
-      // Modal close wiring
-      document.getElementById('cap-modal-close').addEventListener('click', closeCapModal);
-      document.getElementById('cap-modal-cancel').addEventListener('click', closeCapModal);
-      document.getElementById('cap-modal').addEventListener('click', e => {
-        if (e.target.id === 'cap-modal') closeCapModal();
-      });
-
-      document.querySelectorAll('.legal-btn').forEach(btn => {
-        btn.addEventListener('click', () => openLegalModal(btn.dataset.legal));
-      });
-      document.getElementById('legal-modal-close').addEventListener('click', closeLegalModal);
-      document.getElementById('legal-modal-done').addEventListener('click', closeLegalModal);
-      document.getElementById('legal-modal').addEventListener('click', e => {
-        if (e.target.id === 'legal-modal') closeLegalModal();
-      });
-
-      document.addEventListener('keydown', e => {
-        if (e.key === 'Escape') {
-          closeCapModal();
-          closeLegalModal();
-        }
-      });
-
-      // Copy email button
-      document.getElementById('copy-email-btn').addEventListener('click', () => {
-        copyText('tenx@tenxaisolutions.com');
-      });
-
-      // Mobile menu toggle
-      const mobileBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      mobileBtn.addEventListener('click', () => {
-        const isOpen = !mobileMenu.classList.contains('hidden');
-        mobileMenu.classList.toggle('hidden');
-        mobileBtn.setAttribute('aria-expanded', String(!isOpen));
-      });
-      document.querySelectorAll('.mobile-nav-link').forEach(link => {
-        link.addEventListener('click', () => {
-          mobileMenu.classList.add('hidden');
-          mobileBtn.setAttribute('aria-expanded', 'false');
-        });
-      });
-
-      // Adaptive navbar surface on scroll
-      const navbar = document.getElementById('navbar');
-      const brandTitle = document.getElementById('nav-brand-title');
-      const brandSub = document.getElementById('nav-brand-sub');
-      const navEmail = document.getElementById('nav-email');
-      const navLinks = document.querySelectorAll('.nav-link');
-
-      function updateNavbar() {
-        const heroHeight = document.getElementById('home').offsetHeight - 100;
-        const onLight = window.scrollY > heroHeight;
-        if (onLight) {
-          navbar.classList.remove('glass-nav-dark');
-          navbar.classList.add('glass-nav');
-          brandTitle.classList.replace('text-white', 'text-summit-900');
-          brandSub.classList.replace('text-glacier-300/90', 'text-glacier-600');
-          navEmail.classList.replace('text-slate-300', 'text-slate-600');
-          navEmail.classList.replace('hover:text-white', 'hover:text-summit-900');
-          navLinks.forEach(l => {
-            l.classList.remove('text-slate-200', 'hover:text-glacier-300');
-            l.classList.add('text-slate-600', 'hover:text-summit-900');
-          });
-          mobileBtn.classList.remove('border-white/15', 'text-white', 'hover:bg-white/10');
-          mobileBtn.classList.add('border-slate-300', 'text-summit-900', 'hover:bg-slate-100');
-        } else {
-          navbar.classList.add('glass-nav-dark');
-          navbar.classList.remove('glass-nav');
-          brandTitle.classList.replace('text-summit-900', 'text-white');
-          brandSub.classList.replace('text-glacier-600', 'text-glacier-300/90');
-          navEmail.classList.replace('text-slate-600', 'text-slate-300');
-          navEmail.classList.replace('hover:text-summit-900', 'hover:text-white');
-          navLinks.forEach(l => {
-            l.classList.add('text-slate-200', 'hover:text-glacier-300');
-            l.classList.remove('text-slate-600', 'hover:text-summit-900');
-          });
-          mobileBtn.classList.add('border-white/15', 'text-white', 'hover:bg-white/10');
-          mobileBtn.classList.remove('border-slate-300', 'text-summit-900', 'hover:bg-slate-100');
-        }
-      }
-      window.addEventListener('scroll', updateNavbar, { passive: true });
-      updateNavbar();
-
-      // Scroll reveal observer
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12 });
-      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-      // Active navigation scroll-spy
-      const spySections = ['pillars', 'capabilities', 'elevation', 'architecture', 'why-us', 'contact']
-        .map(id => document.getElementById(id))
-        .filter(Boolean);
-      const navSpyObserver = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const id = entry.target.id;
-            navLinks.forEach(link => {
-              link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
-            });
-          }
-        });
-      }, { rootMargin: '-35% 0px -55% 0px' });
-      spySections.forEach(sec => navSpyObserver.observe(sec));
-
-      // Contact form client-side submission + confirmation state
-      const form = document.getElementById('contact-form');
-      const formContainer = document.getElementById('form-container');
-      const confirmBox = document.getElementById('form-confirmation');
-      const errorEl = document.getElementById('form-error');
-      let latestInquirySummary = '';
-
-      form.addEventListener('submit', e => {
-        e.preventDefault();
-        const firstName = document.getElementById('firstName').value.trim();
-        const lastName = document.getElementById('lastName').value.trim();
-        const email = document.getElementById('email').value.trim();
-        const company = document.getElementById('company').value.trim();
-        const focus = document.getElementById('focus').value;
-        const message = document.getElementById('message').value.trim();
-
-        if (!firstName || !lastName || !email || !message) {
-          errorEl.textContent = 'Please complete all required fields before submitting your inquiry.';
-          errorEl.classList.remove('hidden');
-          return;
-        }
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-          errorEl.textContent = 'Please enter a valid work email address.';
-          errorEl.classList.remove('hidden');
-          return;
-        }
-        errorEl.classList.add('hidden');
-
-        const fullName = `${firstName} ${lastName}`;
-        document.getElementById('confirm-name').textContent = fullName;
-        document.getElementById('confirm-email').textContent = email;
-        document.getElementById('confirm-focus').textContent = focus;
-        document.getElementById('confirm-message').textContent = message;
-
-        const rawSubject = `Schone AI Solutions Inquiry — ${focus}`;
-        const rawBody = `Name: ${fullName}\nEmail: ${email}\nCompany: ${company || 'N/A'}\nFocus: ${focus}\n\nProject Goals:\n${message}`;
-        latestInquirySummary = `To: tenx@tenxaisolutions.com\nSubject: ${rawSubject}\n\n${rawBody}`;
-
-        const subject = encodeURIComponent(rawSubject);
-        const body = encodeURIComponent(rawBody);
-        document.getElementById('confirm-mailto').href = `mailto:tenx@tenxaisolutions.com?subject=${subject}&body=${body}`;
-
-        formContainer.classList.add('hidden');
-        confirmBox.classList.remove('hidden');
-        lucide.createIcons();
-        showToast('Inquiry ready for tenx@tenxaisolutions.com');
-      });
-
-      document.getElementById('copy-summary-btn').addEventListener('click', () => {
-        if (latestInquirySummary) {
-          copyText(latestInquirySummary, 'Copied inquiry summary to clipboard');
-        }
-      });
-
-      document.getElementById('reset-form-btn').addEventListener('click', () => {
-        form.reset();
-        latestInquirySummary = '';
-        confirmBox.classList.add('hidden');
-        formContainer.classList.remove('hidden');
-      });
-    });
-  </script>
 </body>
 </html>

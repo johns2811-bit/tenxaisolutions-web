@@ -1,0 +1,4 @@
+Contact: mailto:info@tenxaisolutions.com
+Canonical: https://tenxaisolutions.com/.well-known/security.txt
+Preferred-Languages: en
+Expires: 2028-01-01T00:00:00.000Z
