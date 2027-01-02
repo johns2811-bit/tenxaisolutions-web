@@ -398,7 +398,7 @@
 
       const foot = makeEl('div', 'sxs-cap-foot');
       foot.appendChild(makeEl('span', '', 'View workflow specs'));
-      foot.appendChild(makeEl('span', 'sxs-mono', '→'));
+      foot.appendChild(makeEl('span', 'sxs-meta', '→'));
 
       card.append(top, title, short, foot);
       card.addEventListener('click', () => openCapModal(item));

@@ -24,7 +24,7 @@
   --sxs-error-ink: #f6d3cb;
   --sxs-font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
   --sxs-font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
-  --sxs-font-mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  --sxs-font-label: 'Bahnschrift', 'DIN Alternate', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
   --sxs-radius: 4px;
   --sxs-max-w: 1200px;
 }
@@ -98,8 +98,8 @@ button {
   padding: 0 28px;
 }
 
-.sxs-mono {
-  font-family: var(--sxs-font-mono);
+.sxs-meta {
+  font-family: var(--sxs-font-label);
   font-variant-numeric: tabular-nums;
 }
 
@@ -284,7 +284,7 @@ button {
 }
 
 .sxs-brand-domain {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.65rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -391,7 +391,7 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -408,7 +408,7 @@ button {
 }
 
 .sxs-section-num {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -505,7 +505,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 12px 28px;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.74rem;
   letter-spacing: 0.06em;
   color: var(--sxs-ink-subtle);
@@ -543,7 +543,7 @@ button {
 }
 
 .sxs-ledger-label {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -551,7 +551,7 @@ button {
 }
 
 .sxs-ledger-year {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.7rem;
   letter-spacing: 0.08em;
   opacity: 0.85;
@@ -587,7 +587,7 @@ button {
 }
 
 .sxs-ledger-val {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.84rem;
   font-weight: 700;
   color: var(--sxs-pine);
@@ -600,7 +600,7 @@ button {
   padding: 14px 22px;
   background-color: var(--sxs-paper-alt);
   border-top: 1px solid var(--sxs-rule);
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.7rem;
   letter-spacing: 0.04em;
   color: var(--sxs-ink-muted);
@@ -673,7 +673,7 @@ button {
 }
 
 .sxs-blueprint-tag {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -693,7 +693,7 @@ button {
 
 .sxs-blueprint-unit {
   margin-top: 4px;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--sxs-ink-subtle);
@@ -716,7 +716,7 @@ button {
 
 .sxs-benchmark-note {
   margin: 16px 0 0;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.72rem;
   color: var(--sxs-ink-subtle);
 }
@@ -738,7 +738,7 @@ button {
 }
 
 .sxs-pillar-index {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -859,7 +859,7 @@ button {
 }
 
 .sxs-cap-tag {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -868,7 +868,7 @@ button {
 }
 
 .sxs-cap-metric {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.68rem;
   color: var(--sxs-pine);
   background-color: var(--sxs-pine-tint);
@@ -956,7 +956,7 @@ button {
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -989,7 +989,7 @@ button {
 }
 
 .sxs-process-phase {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -1007,7 +1007,7 @@ button {
 }
 
 .sxs-process-badge {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.72rem;
   font-weight: 600;
   color: var(--sxs-pine);
@@ -1050,14 +1050,14 @@ button {
   margin-top: 8px;
   display: flex;
   justify-content: space-between;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.7rem;
   color: var(--sxs-ink-subtle);
 }
 
 .sxs-deliverables-label {
   margin-top: 28px;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -1189,7 +1189,7 @@ button {
 }
 
 .sxs-role-side-label {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -1232,7 +1232,7 @@ button {
 }
 
 .sxs-booking-kicker {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -1265,7 +1265,7 @@ button {
 
 .sxs-desk-email {
   margin-top: 6px;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--sxs-dark-ink);
@@ -1407,7 +1407,7 @@ button {
 
 .sxs-success-tag {
   display: inline-block;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -1492,14 +1492,14 @@ button {
 
 .sxs-footer-domain {
   margin-top: 14px;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.78rem;
   color: var(--sxs-dark-ink);
 }
 
 .sxs-footer-col-title {
   margin: 0;
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -1597,7 +1597,7 @@ button {
 }
 
 .sxs-modal-kicker {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -1638,7 +1638,7 @@ button {
 }
 
 .sxs-modal-points-title {
-  font-family: var(--sxs-font-mono);
+  font-family: var(--sxs-font-label);
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.14em;
