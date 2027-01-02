@@ -5,7 +5,7 @@ Static production website for **TenX AI Solutions**, hosted on **GitHub Pages** 
 ## Repository Structure
 
 - `index.html` — Semantic markup with strict Content Security Policy (zero external JS/CSS/font CDNs, zero inline scripts or styles)
-- `assets/css/sxs-core.css` — Self-hosted responsive design system (`--sxs-*` tokens, warm editorial palette, system editorial serif and clean geometric sans stacks)
+- `assets/css/sxs-core.css` — Self-hosted responsive design system (`--sxs-*` tokens, matte black & brushed gold palette, unified clean sans-serif typography)
 - `assets/js/sxs-app.js` — Client-side interactivity (filterable capabilities, process selector, team tabs, accessible modals, direct AJAX inquiry form)
 - `.well-known/security.txt` — Security disclosure metadata
 - `CNAME` — Custom domain configuration (`tenxaisolutions.com`)

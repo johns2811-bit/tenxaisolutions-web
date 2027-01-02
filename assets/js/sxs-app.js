@@ -62,12 +62,12 @@
       id: 'privacy-guardrails',
       category: 'governance',
       tag: 'Cost & Governance',
-      metric: 'Zero data leakage',
-      title: 'Zero Data Leakage & Approval Gates',
-      short: 'Keep client data, financials, and proprietary code off public training sets with clear human checkpoints.',
-      desc: 'Small and mid-market businesses cannot afford reckless automation. Every workflow we deploy ships with least-privilege credentials, strict non-training defaults, structured output logs, and instant manual override.',
+      metric: 'Human approval gates',
+      title: 'Access Controls & Approval Guardrails',
+      short: 'Keep sensitive workflows scoped with least-privilege permissions, audit logs, and clear human sign-off checkpoints.',
+      desc: 'Small and mid-market businesses need practical guardrails without reckless automation. We configure workflows with least-privilege credentials, non-training provider settings where supported, structured action logs, and instant manual override.',
       points: [
-        'Strict data-retention and zero-training defaults across providers',
+        'Non-training API settings and tight retention controls where supported',
         'Role-based permission scopes and read-only dry-run staging modes',
         'Human review queues before sensitive customer or billing actions',
         'Complete action logs so owners can audit what ran and why',
@@ -211,7 +211,7 @@
       id: 'finance',
       label: 'Finance & Admin',
       headline: 'Cut wasted software spend and close routine checks faster',
-      summary: 'Automate recurring invoice matching, exception alerts, and vendor cost reviews while enforcing clear spend limits and zero data leakage across every AI workflow.',
+      summary: 'Automate recurring invoice matching, exception alerts, and vendor cost reviews while enforcing clear spend limits, scoped permissions, and auditable action logs.',
       bullets: [
         'Automated document checks flagging anomalies for human review',
         'Hard monthly ceilings on AI API and cloud execution costs',
@@ -229,7 +229,7 @@
       paragraphs: [
         'TenX AI Solutions (tenxaisolutions.com) respects your privacy. Details submitted through our direct inquiry form are transmitted over HTTPS solely to our form-processing service (FormSubmit) for delivery to ' + contactEmail + ' so we can respond to your request.',
         'Scheduling links direct you to Google Calendar appointment booking, which is governed by Google’s privacy policy. We do not sell, rent, or trade prospect contact information.',
-        'For client engagements, we enforce strict data-stewardship defaults: your business data, customer records, and proprietary code are kept off public model training sets with least-privilege access controls.',
+        'For client engagements, we configure least-privilege access and non-training provider settings where supported. While we follow practical security controls, no internet-connected system can guarantee complete immunity from unauthorized third-party attacks or intrusion.',
         'To request access to or deletion of any inquiry details you have sent, write to ' + contactEmail + '.',
       ],
     },
@@ -237,7 +237,7 @@
       title: 'Terms of Service',
       paragraphs: [
         'This website describes the automation, AI engineering, and advisory services offered by TenX AI Solutions (tenxaisolutions.com). Sample blueprints and ROI benchmarks are representative planning figures and do not constitute guaranteed results.',
-        'Specific project scopes, timelines, security requirements, fees, and deliverables are established exclusively through mutually signed Statements of Work and service agreements.',
+        'Specific project scopes, timelines, security requirements, fees, and deliverables are established exclusively through mutually signed Statements of Work and service agreements. No online platform or workflow is immune from external cyber threats, and liability terms are governed solely by signed agreements.',
         'All original site content, layout systems, and written materials are the property of TenX AI Solutions. Copyright 2027 TenX AI Solutions. Inquiries may be directed to ' + contactEmail + '.',
       ],
     },
@@ -704,8 +704,20 @@
       .filter(Boolean);
 
     if ('IntersectionObserver' in window && sections.length && navLinks.length) {
+      const clearNavAtTop = () => {
+        if (window.scrollY < 200) {
+          navLinks.forEach((link) => link.classList.remove('is-active'));
+        }
+      };
+      window.addEventListener('scroll', clearNavAtTop, { passive: true });
+      clearNavAtTop();
+
       const spy = new IntersectionObserver(
         (entries) => {
+          if (window.scrollY < 200) {
+            navLinks.forEach((link) => link.classList.remove('is-active'));
+            return;
+          }
           entries.forEach((entry) => {
             if (entry.isIntersecting) {
               const target = '#' + entry.target.id;
