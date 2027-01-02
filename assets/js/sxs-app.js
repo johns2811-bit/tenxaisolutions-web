@@ -4,7 +4,7 @@
   const contactEmail = ['info', 'tenxaisolutions.com'].join('@');
 
   const CFG = Object.freeze({
-    brandName: 'Schone AI Solutions',
+    brandName: 'TenX AI Solutions',
     domain: 'tenxaisolutions.com',
     contactEmail,
     bookingUrl: 'https://calendar.app.google/3bAboSWSBrDPncEB7',
@@ -227,7 +227,7 @@
     privacy: {
       title: 'Privacy Policy',
       paragraphs: [
-        'Schone AI Solutions (tenxaisolutions.com) respects your privacy. Details submitted through our direct inquiry form are transmitted over HTTPS solely to our form-processing service (FormSubmit) for delivery to ' + contactEmail + ' so we can respond to your request.',
+        'TenX AI Solutions (tenxaisolutions.com) respects your privacy. Details submitted through our direct inquiry form are transmitted over HTTPS solely to our form-processing service (FormSubmit) for delivery to ' + contactEmail + ' so we can respond to your request.',
         'Scheduling links direct you to Google Calendar appointment booking, which is governed by Google’s privacy policy. We do not sell, rent, or trade prospect contact information.',
         'For client engagements, we enforce strict data-stewardship defaults: your business data, customer records, and proprietary code are kept off public model training sets with least-privilege access controls.',
         'To request access to or deletion of any inquiry details you have sent, write to ' + contactEmail + '.',
@@ -236,9 +236,9 @@
     terms: {
       title: 'Terms of Service',
       paragraphs: [
-        'This website describes the automation, AI engineering, and advisory services offered by Schone AI Solutions (tenxaisolutions.com). Sample blueprints and ROI benchmarks are representative planning figures and do not constitute guaranteed results.',
+        'This website describes the automation, AI engineering, and advisory services offered by TenX AI Solutions (tenxaisolutions.com). Sample blueprints and ROI benchmarks are representative planning figures and do not constitute guaranteed results.',
         'Specific project scopes, timelines, security requirements, fees, and deliverables are established exclusively through mutually signed Statements of Work and service agreements.',
-        'All original site content, layout systems, and written materials are the property of Schone AI Solutions. Copyright 2027 Schone AI Solutions. Inquiries may be directed to ' + contactEmail + '.',
+        'All original site content, layout systems, and written materials are the property of TenX AI Solutions. Copyright 2027 TenX AI Solutions. Inquiries may be directed to ' + contactEmail + '.',
       ],
     },
   });
@@ -628,7 +628,7 @@
             company: company || 'Not specified',
             focus,
             message,
-            _subject: 'Schone AI Solutions Discovery Inquiry — ' + focus,
+            _subject: 'TenX AI Solutions Discovery Inquiry — ' + focus,
             _replyto: email,
             _template: 'table',
             _honey: '',

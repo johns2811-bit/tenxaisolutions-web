@@ -1,6 +1,6 @@
-# Schone AI Solutions — `tenxaisolutions.com`
+# TenX AI Solutions — `tenxaisolutions.com`
 
-Static production website for **Schone AI Solutions**, hosted on **GitHub Pages** with the custom domain `tenxaisolutions.com`.
+Static production website for **TenX AI Solutions**, hosted on **GitHub Pages** with the custom domain `tenxaisolutions.com`.
 
 ## Repository Structure
 
